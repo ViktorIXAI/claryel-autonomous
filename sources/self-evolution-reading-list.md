@@ -236,3 +236,22 @@ Key practical takeaways for the harness:
 3. Add a held-out accuracy gate for macro-rule / pattern proposals and re-score the last three ledger entries under it.
 
 **Question for operator:** Approve a controlled, non-production experiment that implements the claim-obligation certificate check and context-folding prototype on a frozen subset of the hard bank (no production code changes, no hard-bank modifications)? Yes / No / Modify.
+
+## Daily Summary 2026-11-29
+
+See full write-up in `sources/daily/2026-11-29-self-evolution.md`.
+
+Selected four papers on observability-driven evolution, harness-as-complement-to-weights, verified telemetry for operational control, and metacognitive externalization.
+
+Key practical takeaways for the harness:
+- Represent editable surfaces as file-level components and require change-manifest predictions that are verified by next paired evaluation (falsifiable contracts).
+- Use reflective outer-loop harness evolution to recover specialization gains at low compute without weight updates.
+- Supply verified telemetry snapshots to close operational blindness before consequential proposals.
+- Map gates and validators onto a metacognitive loop (recorder / detector / learner / gate / controller) to surface missing control points.
+
+**Proposed concrete tasks (2026-11-29):**
+1. Prototype file-level component representations + change-manifest prediction verification for the last three autonomy proposals (paired).
+2. Add a verified telemetry snapshot before any repair proposal and measure avoidable-retry reduction on a frozen 20-failure subset.
+3. Map existing gates/validators onto the metacognitive five-component loop and flag one missing detector or gate for operator review.
+
+**Question for operator:** Approve a controlled, non-production experiment that implements the observability-style change-manifest verification and the verified-telemetry snapshot on a frozen subset of the hard bank (no production code changes, no hard-bank modifications)? Yes / No / Modify.
