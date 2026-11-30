@@ -255,3 +255,21 @@ Key practical takeaways for the harness:
 3. Map existing gates/validators onto the metacognitive five-component loop and flag one missing detector or gate for operator review.
 
 **Question for operator:** Approve a controlled, non-production experiment that implements the observability-style change-manifest verification and the verified-telemetry snapshot on a frozen subset of the hard bank (no production code changes, no hard-bank modifications)? Yes / No / Modify.
+
+## Daily Summary 2026-11-30
+
+See full write-up in `sources/daily/2026-11-30-self-evolution.md`.
+
+Selected three papers on evidence-producing certificates, online environment repair against reward hacking, and agent-directed evolution risks from an economics perspective.
+
+Key practical takeaways for the harness:
+- Prefer claim-obligation certificates over scalar scores; require independent contract compilation and audited obligations before acceptance.
+- Use asynchronous, three-gate-validated repairs that leave triggering rewards unchanged to close exploit paths without hiding incentives.
+- Annotate proposals with explicit evaluation targets and require independent protected-subset confirmation to detect misspecification.
+
+**Proposed concrete tasks (2026-11-30):**
+1. Prototype a minimal claim-obligation certificate for the last five hard-bank failures and compare detection of silent/reward-hacking cases against current gates (paired, non-production).
+2. Instrument one recent failure cluster for execution-invariant violations and generate a single three-gate-validated repair proposal for operator review.
+3. Add an explicit evaluation-target + misspecification-risk field to the next autonomy ledger entry and require an independent protected-subset confirmation.
+
+**Question for operator:** Approve a controlled, non-production experiment that implements the claim-obligation certificate prototype and the three-gate-validated repair candidate on a frozen subset of the hard bank (no production code changes, no hard-bank modifications)? Yes / No / Modify.
