@@ -1,0 +1,23 @@
+# Issue #25 bounded audit — run 211
+
+- review_time_utc: 2026-11-30T17:17:13Z
+- issue: https://github.com/ViktorIXAI/claryel-autonomous/issues/25
+- issue_state_observed: open
+- pre_write_tip: d3950d048390cee22599d67fe0afe049ba254d5a
+- current_tip_source: GitHub commit search, descending committer date
+- combined_status_for_pre_write_tip: statuses=[]
+- ci_interpretation: unknown/incomplete; an empty legacy status payload is not evidence of a passing current-tip CI run
+- governing_documents_read:
+  - README.md
+  - docs/TESTING-PHILOSOPHY.md
+  - docs/EVIDENCE-PRESERVATION.md
+- audit_history_read: issue #25 comments through run 210 and latest audit commits
+- repository_metadata_read: default branch and permissions via repository metadata
+- unresolved_items:
+  - authoritative current-tip CI result is not independently visible through the available GitHub connector surface
+  - prior exact-tip evidence still records failed gitleaks and tests (3.13) checks on an earlier tip
+  - repository-wide semantic/provenance/contradiction coverage is not proven exhaustive
+- historical_data_modified: false
+- security_or_permission_change: false
+- disposition: keep issue #25 open; do not close or email completion
+- rationale: this append-only record preserves the current observation and explicitly distinguishes unknown CI evidence from a pass; no historical artifact, raw result, security boundary, production setting, permission, or benchmark data was changed.
