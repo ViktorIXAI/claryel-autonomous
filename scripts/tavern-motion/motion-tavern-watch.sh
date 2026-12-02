@@ -71,6 +71,15 @@ ha_get() { # ha_get <url> -> тело ответа, последней стро�
 }
 ha_code() { printf '%s' "$1" | tail -n 1; }
 ha_body() { printf '%s' "$1" | sed '$d'; }
+# HA-blindness reporting: while HA is knowingly down (2026-12-02: container in a crash loop during
+# Viktor's migration), the same alert every 15 min is 30+ lines a day of noise. Print on state
+# change (ok -> blind), remind at most once every 4 h while blind, and say so when sight returns.
+BLIND_MARK=/tmp/motion-tavern/ha-blind.state
+blind_now=0; gate_open=1; b_state=ok
+if [ -r "$BLIND_MARK" ]; then
+    read -r b_state b_ts < "$BLIND_MARK" 2>/dev/null || { b_state=ok; b_ts=0; }
+    [ "$b_state" = "blind" ] && [ $(( $(date +%s) - b_ts )) -lt 14400 ] && gate_open=0
+fi
 if [ "$state" = "active" ] && [ -r "$TOKEN_FILE" ]; then
     resp=$(ha_get "$HA_URL/api/states/$BOOLEAN")
     code=$(ha_code "$resp")
@@ -78,7 +87,10 @@ if [ "$state" = "active" ] && [ -r "$TOKEN_FILE" ]; then
     # HA was healthy (logged nothing, answered 0.5 ms a minute later, container up 3 h).
     if [ "$code" != "200" ]; then sleep 3; resp=$(ha_get "$HA_URL/api/states/$BOOLEAN"); code=$(ha_code "$resp"); fi
     body=$(ha_body "$resp")
-    [ "$code" != "200" ] && echo "HA UNREADABLE: http=$code for $BOOLEAN - the tavern watchdog is blind (check token and HA_URL)"
+    if [ "$code" != "200" ]; then
+        blind_now=1
+        [ "$gate_open" = "1" ] && echo "HA UNREADABLE: http=$code for $BOOLEAN - the tavern watchdog is blind (check token and HA_URL)"
+    fi
     latch=$(printf '%s' "$body" | sed -n 's/.*"state":"\([^"]*\)".*/\1/p' | head -1)
     changed=$(printf '%s' "$body" | sed -n 's/.*"last_changed":"\([^"]*\)".*/\1/p' | head -1)
     if [ "$latch" = "on" ] && [ -n "$changed" ]; then
@@ -105,7 +117,10 @@ SWITCH=switch.taverna_taverna_basicr4_sonoff_1002bd4e01_1
 if [ "$state" = "active" ] && [ -r "$TOKEN_FILE" ]; then
     resp=$(ha_get "$HA_URL/api/states/$SWITCH")
     code=$(ha_code "$resp"); sbody=$(ha_body "$resp")
-    [ "$code" != "200" ] && echo "HA UNREADABLE: http=$code for $SWITCH - the lamp check is blind"
+    if [ "$code" != "200" ]; then
+        blind_now=1
+        [ "$gate_open" = "1" ] && echo "HA UNREADABLE: http=$code for $SWITCH - the lamp check is blind"
+    fi
     lamp=$(printf '%s' "$sbody" | sed -n 's/.*"state":"\([^"]*\)".*/\1/p' | head -1)
     onsince=$(printf '%s' "$sbody" | sed -n 's/.*"last_changed":"\([^"]*\)".*/\1/p' | head -1)
     if [ "$lamp" = "on" ]; then
@@ -118,6 +133,15 @@ if [ "$state" = "active" ] && [ -r "$TOKEN_FILE" ]; then
             echo "LAMP ON WITHOUT MOTION: $SWITCH has been on for ${age}s with motion sensor '$sensor' - automation taverna_svet_gorit_bez_dvizheniia_vykliuchit did not switch it off"
         fi
     fi
+fi
+
+if [ "$blind_now" = "1" ] && [ "$gate_open" = "1" ]; then
+    mkdir -p "$(dirname "$BLIND_MARK")"
+    printf 'blind %s\n' "$(date +%s)" > "$BLIND_MARK"
+fi
+if [ "$state" = "active" ] && [ "$blind_now" = "0" ] && [ "$b_state" = "blind" ]; then
+    echo "HA READABLE AGAIN: the tavern watchdog sees Home Assistant again"
+    printf 'ok 0\n' > "$BLIND_MARK"
 fi
 
 # Reachability of the relay: it went 'unavailable' 4 times on 2026-11-18 (11:35, 11:36, 13:01,
