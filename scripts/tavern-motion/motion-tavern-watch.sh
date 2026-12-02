@@ -209,14 +209,24 @@ for chunk in chunks:
         except Exception:
             continue
 rows.sort()
+# 2026-12-02: after the HA upgrade, 'unavailable' blips appeared at :15:49 and :45:49, exactly 1 s
+# long - the eWeLink device-list refresh drops the entity for a second. Not an outage. Only count
+# and measure drops of >=5 s; the RELAY UNREACHABLE branch still fires on any drop in progress.
+MIN_DROP = 5
 drops = 0; longest = 0; start = None
 for ts, st in rows:
     if st == "unavailable" and start is None:
         start = ts; drops += 1
     elif st != "unavailable" and start is not None:
-        longest = max(longest, int((ts - start).total_seconds())); start = None
+        dur = int((ts - start).total_seconds())
+        if dur < MIN_DROP:
+            drops -= 1
+        longest = max(longest, dur); start = None
 if start is not None:
-    longest = max(longest, int((datetime.datetime.now(datetime.timezone.utc) - start).total_seconds()))
+    dur = int((datetime.datetime.now(datetime.timezone.utc) - start).total_seconds())
+    if dur < MIN_DROP:
+        drops -= 1
+    longest = max(longest, dur)
 print(drops, longest)
 ' 2>/dev/null || echo "-1 0")
     drops=$(printf '%s' "$flap" | awk '{print $1}'); longest=$(printf '%s' "$flap" | awk '{print $2}')
