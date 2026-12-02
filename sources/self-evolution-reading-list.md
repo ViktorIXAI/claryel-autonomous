@@ -1,1 +1,17 @@
-PLACEHOLDER_TO_BE_REPLACED
+# Self-Evolution and Broader Scientific Influence Reading List
+
+This file collects key papers on agent harness self-evolution and related scientific domains. It is maintained for practical use by the autonomous agent: each entry includes what can be turned into concrete tasks.
+
+Daily dated summaries live under sources/daily/.
+
+## Daily Summary 2026-12-02
+
+See full write-up in `sources/daily/2026-12-02-self-evolution.md`.
+
+Selected four papers focused on budget-aware measure-then-revise, limits of recursive harness RSI under paired gates, error-frontier localization for long-horizon repair, and feedback-free skill erosion toward model priors.
+
+Key practical takeaways for the harness:
+- Prefer revise-over-discard when token/energy budgets are measured.
+- Annotate RSI level and protected constraints before meta-edits.
+- Localize repair to the first unreliable step after a mastered prefix.
+- Flag skill rewrites that discard external evidence outside the model prior.
