@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-03
+
+See full write-up in `sources/daily/2026-12-03-self-evolution.md`.
+
+Selected four papers focused on intervention failure repair and interactions, modular self-improving harness framework, observability-driven AHE evolution, and self-healing admission control for self-modification.
+
+Key practical takeaways for the harness:
+- Tag proposals by failure type and require visible error signals before harness recovery.
+- Require change manifests (predicted repair + component + expected delta) and falsify them.
+- Gate promotion on protected-subset non-regression (with margin) in addition to trigger improvement.
+- Prefer modular component edits (tools/middleware/memory/verification) over full rewrites or pure prompts.
+
 ## Daily Summary 2026-12-02
 
 See full write-up in `sources/daily/2026-12-02-self-evolution.md`.
