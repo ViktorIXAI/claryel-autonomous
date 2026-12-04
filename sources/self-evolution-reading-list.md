@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-04
+
+See full write-up in `sources/daily/2026-12-04-self-evolution.md`.
+
+Selected four papers focused on grounded fact constraints for RSI, human-gated bounded improvement across projects, budget-aware measure-then-revise of compute routers, and deterministic pure-function verification gates.
+
+Key practical takeaways for the harness:
+- Require grounding citations (measurement or trajectory) for any new fact or rule in autonomy proposals.
+- Prefer measure-then-revise over discard when token budgets are exceeded; gate on both accuracy and compliance.
+- Use independent or deterministic verifiers on admission gates; log defect-detection rate.
+- Annotate RSI level and enforce domain-agnostic phrasing for meta-edits; protect unobserved hazards externally.
+
 ## Daily Summary 2026-12-03
 
 See full write-up in `sources/daily/2026-12-03-self-evolution.md`.
