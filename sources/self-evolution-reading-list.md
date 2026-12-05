@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-05
+
+See full write-up in `sources/daily/2026-12-05-self-evolution.md`.
+
+Selected four papers focused on preservation-aware evaluation of harness evolution, modular gated self-improving harnesses, regularization against overfitting in RSI, and external admission control for self-modification.
+
+Key practical takeaways for the harness:
+- Require preservation-aware paired metrics (coverage gain + coverage loss + collateral regression rate) before promotion.
+- Prefer modular component edits with change manifests and independent validation gates over full rewrites.
+- Apply proposal regularization (edit limits, prefer unexplored components) and a pruner for sub-threshold changes to reduce overfitting.
+- Enforce external replay-based admission: trigger improvement without protected-subset regression; log collateral-regression rate; periodic corpus re-test.
+
 ## Daily Summary 2026-12-04
 
 See full write-up in `sources/daily/2026-12-04-self-evolution.md`.
