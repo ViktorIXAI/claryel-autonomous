@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-06
+
+See full write-up in `sources/daily/2026-12-06-self-evolution.md`.
+
+Selected four papers/works focused on dual-loop optimization of the improver itself, empirical limits of editor advantage in RSI, verifiable narrow-interface policy evolution (eBPF-style), and budget-aware measure-then-revise of compute routers.
+
+Key practical takeaways for the harness:
+- Separate and gate meta-edits (improver) with matched-task/budget comparison; log improver-transfer separately from task-harness transfer.
+- Require editor-advantage isolation (evolved vs initial editor on fixed targets) before treating task gains as evidence of better RSI ability.
+- Prefer narrow typed hooks + external deterministic (SMT-style) verification for safety-critical policies over free-form rewrites.
+- Prefer measure-then-revise over discard for budget-exceeding candidates; gate on accuracy + compliance.
+
 ## Daily Summary 2026-12-05
 
 See full write-up in `sources/daily/2026-12-05-self-evolution.md`.
