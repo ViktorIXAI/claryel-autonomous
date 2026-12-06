@@ -184,23 +184,29 @@ def main():
             prev_low = {}
 
     findings, cur_low = [], {}
+    # dedup key -> device token: a finding that only changed shape for the same device
+    # (LINK WEAK -> OFFLINE) must not read as "RESTORED" next to the new finding.
+    finding_dev = {}
 
-    def add(msg):
+    def add(msg, dev=None):
         # The dedup key drops the digits: a sensor whose LQI bounces 7 -> 0 -> 21 is ONE problem,
         # not a new one, and must not re-alert on every tick.
-        findings.append((re.sub(r"\d+", "#", msg), msg))
+        k = re.sub(r"\d+", "#", msg)
+        findings.append((k, msg))
+        if dev is not None:
+            finding_dev[k] = dev
 
     for key, rec in sorted(by_dev.items()):
         if rec["primary_offline"] or len(rec["offline"]) >= 3:
-            add("ZIGBEE OFFLINE: %s (%d entities unavailable)" % (key, len(rec["offline"])))
+            add("ZIGBEE OFFLINE: %s (%d entities unavailable)" % (key, len(rec["offline"])), dev=key)
         if rec["lqi"] is not None and rec["lqi"] < LQI_MIN:
-            add("ZIGBEE LINK WEAK: %s LQI=%d (below %d)" % (key, int(rec["lqi"]), LQI_MIN))
+            add("ZIGBEE LINK WEAK: %s LQI=%d (below %d)" % (key, int(rec["lqi"]), LQI_MIN), dev=key)
         if rec["rssi"] is not None and rec["rssi"] < RSSI_MAX:
-            add("ZIGBEE LINK WEAK: %s RSSI=%d dBm (below %d)" % (key, int(rec["rssi"]), RSSI_MAX))
+            add("ZIGBEE LINK WEAK: %s RSSI=%d dBm (below %d)" % (key, int(rec["rssi"]), RSSI_MAX), dev=key)
         if rec["batt"] is not None and rec["batt"] < BATT_MIN:
             cur_low[key] = rec["batt"]
             if key in prev_low:
-                add("BATTERY LOW (confirmed twice): %s = %d %%" % (key, int(rec["batt"])))
+                add("BATTERY LOW (confirmed twice): %s = %d %%" % (key, int(rec["batt"])), dev=key)
 
     os.makedirs(STATE_DIR, exist_ok=True)
     prev = load_prev()
@@ -211,26 +217,39 @@ def main():
         add("ZIGBEE SENDS NOT REACHING DEVICES (device looks online but cannot be commanded): %s"
             % ", ".join(who[:4]))
     prev_keys = set(prev.get("keys", prev.get("findings", [])))
+    prev_msgs = prev.get("msgs", {})     # dedup key -> last printed message (real names)
+    prev_devs = prev.get("devs", {})     # dedup key -> device token
     keys = {k for k, _ in findings}
+    cur_devs = {d for d in finding_dev.values() if d}
 
     now = time.time()
     changed = prev_keys != keys
     stale = (now - prev.get("at", 0)) > RE_ALERT_H * 3600
     if not findings:
         for k in sorted(prev_keys):
-            print("RADIO RESTORED: %s" % k)
-        json.dump({"keys": [], "at": now, "batt_low": cur_low, "deliv_seen": newest}, open(STATE_FILE, "w"))
+            print("RADIO RESTORED: %s" % prev_msgs.get(k, k))
+        json.dump({"keys": [], "msgs": {}, "devs": {}, "at": now, "batt_low": cur_low,
+                   "deliv_seen": newest}, open(STATE_FILE, "w"))
         return 0
     if not changed and not stale:
-        return 0                            # same problem, already reported recently
+        # Same problem, already reported recently: no alert, but upgrade the state shape
+        # (keeping the alert clock) so the next RESTORED line can print real names.
+        prev["msgs"] = {k: m for k, m in findings}
+        prev["devs"] = finding_dev
+        json.dump(prev, open(STATE_FILE, "w"))
+        return 0
     print("RADIO PROBLEMS (%d)%s:" % (len(findings),
                                       " — unchanged since last report" if not changed else ""))
     for _, msg in findings:
         print("  " + msg)
     for k in sorted(prev_keys - keys):
-        print("  RADIO RESTORED: " + k)
-    json.dump({"keys": sorted(keys), "at": now, "batt_low": cur_low, "deliv_seen": newest},
-              open(STATE_FILE, "w"))
+        # The device still has a problem — the finding only changed shape (e.g. LINK WEAK
+        # turned into OFFLINE). Calling that RESTORED is worse than silence.
+        if prev_devs.get(k) in cur_devs:
+            continue
+        print("  RADIO RESTORED: " + prev_msgs.get(k, k))
+    json.dump({"keys": sorted(keys), "msgs": {k: m for k, m in findings}, "devs": finding_dev,
+               "at": now, "batt_low": cur_low, "deliv_seen": newest}, open(STATE_FILE, "w"))
     return 0
 
 
