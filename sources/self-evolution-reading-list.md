@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-07
+
+See full write-up in `sources/daily/2026-12-07-self-evolution.md`.
+
+Selected four papers focused on harness-sensitivity measurement (HSA), auditable claim-evidence binding (EvidenceTree), modular gated self-improvement architecture, and retrospective repair from failures (ReBranch).
+
+Key practical takeaways for the harness:
+- Measure harness edits with paired behavior metrics (grounding, verification, recovery) against rerun noise, not only final TSR.
+- Require claim registration (evidence source + expected delta) before scoring supporting traces; retain all intermediate results in the ledger.
+- Prefer modular component patches with held-out validation over full rewrites; map proposals to the four editable components.
+- On failed gates, generate a retrospective revision (localize + concrete alternative) and re-score before discard.
+
 ## Daily Summary 2026-12-06
 
 See full write-up in `sources/daily/2026-12-06-self-evolution.md`.
