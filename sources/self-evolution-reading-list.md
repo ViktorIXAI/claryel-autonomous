@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-08
+
+See full write-up in `sources/daily/2026-12-08-self-evolution.md`.
+
+Selected four papers focused on verified experience distillation from repairs, budget-aware measure-then-revise of compute routers, modular gated self-improvement architecture, and reinforcement-style harness building.
+
+Key practical takeaways for the harness:
+- Distill short reusable Experiences from verified repair sequences and require approval before ledger admission; measure call reduction and transfer.
+- Prefer measure-then-revise over discard for budget-exceeding candidates; log consumption and re-score revised policies under paired evidence.
+- Require component-mapped change manifests (context/state, control, action, verification) and prefer modular patches with held-out gates.
+- Map proposals to editable components and enforce strict non-regression on protected subsets before acceptance.
+
 ## Daily Summary 2026-12-07
 
 See full write-up in `sources/daily/2026-12-07-self-evolution.md`.
