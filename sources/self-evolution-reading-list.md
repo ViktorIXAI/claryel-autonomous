@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-09
+
+See full write-up in `sources/daily/2026-12-09-self-evolution.md`.
+
+Selected four works focused on verification plateau + retrospective verifier distillation, auditable claim-evidence binding with full retention, variance-as-signal diagnosis via high/low contrast, and verified narrow-interface policies (eBPF-style).
+
+Key practical takeaways for the harness:
+- Require claim registration before scoring supporting evidence; retain all intermediate results for exact replay and false-support control.
+- Distill lightweight verifier ranking from post-commit evidence on multi-candidate pools; gate verifier updates on held-out slices and measure recovered accuracy.
+- Turn high run-to-run variance into diagnostic signal by contrasting high- vs low-scoring traces along the evidence chain.
+- Prefer narrow typed hooks + pre-admission verification for control/policy changes over unrestricted rewrites.
+
 ## Daily Summary 2026-12-08
 
 See full write-up in `sources/daily/2026-12-08-self-evolution.md`.
