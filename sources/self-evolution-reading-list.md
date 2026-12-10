@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-10
+
+See full write-up in `sources/daily/2026-12-10-self-evolution.md`.
+
+Selected four works focused on limits of recursive harness improvement (fluctuating rather than accumulating gains), verified experience distillation from repairs with approval gates, explicit executable orchestration scripts with failure-driven regeneration and fact store, and RSI benchmarking in scientific research domains.
+
+Key practical takeaways for the harness:
+- Annotate RSI level and require generation-wise improver isolation (evolved vs initial creator under matched budget) before treating multi-generation gains as evidence of better RSI ability.
+- Distill short reusable Experiences from verified repair sequences and require approval before ledger admission; measure call reduction and near-transfer.
+- Represent control paths as explicit scripts or modular patches; on failed gates generate retrospective revision + fact entry and re-score before discard.
+- Treat task-harness improvement and improver improvement as distinct capabilities; prefer domain-agnostic phrasing and external protection for meta-edits.
+
 ## Daily Summary 2026-12-09
 
 See full write-up in `sources/daily/2026-12-09-self-evolution.md`.
