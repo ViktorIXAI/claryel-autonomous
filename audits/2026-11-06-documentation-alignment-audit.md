@@ -108,3 +108,12 @@ Observed: issue #25 remains open; repository metadata still reports public visib
 Exact-tip evidence for commit `a0c7eaa1a20dc19bdced51830a07e2158ad76004`: combined status returned no statuses; pull-request-triggered workflow lookup returned no runs; push-triggered runs returned `secret-scan` failure (run `48241208145`), while `contour self-tests` (run `48241208253`), `hard-v6 scoring contracts` (run `48241208153`), and `devsecops` (run `48241208249`) succeeded. This is not a green exact-tip verification because the security scan failed and combined status is empty.
 
 Disposition: no benchmark, source, workflow, security setting, production setting, historical artifact, or GitHub metadata was changed. Issue #25 remains open because independent completion criteria are not met. This addendum is append-only and preserves prior observations and provenance.
+
+
+## Scheduled evidence checkpoint — 2026-12-10 (05:25 CET; exact UTC observed)
+
+This bounded run re-inspected issue #25, the latest default-branch commit and selected documentation, current repository metadata, the append-only audit log, and exact-tip GitHub Actions evidence. The repository remains public with default branch `main`; the connected GitHub metadata reports administrator and push permissions, and the repository description still uses autonomy-forward wording while the `reproducible-research` topic remains present.
+
+The issue remains open. The audit remains explicitly partial: the 723-entry tree inventory is structural rather than an individual content audit; owner questions remain unresolved; current GitHub About/topic wording has not been corrected; and exact-tip CI evidence is not an independent green completion proof. The current audit record continues to note that issue #13 contains an explicit owner STOP for FRESH100 execution.
+
+No benchmark, source, workflow, security setting, production setting, historical artifact, or GitHub metadata was changed in this checkpoint. This addendum is append-only and preserves prior observations and provenance. Remaining acceptance gaps are unchanged: comprehensive current-facing coverage, independently verified CI/link evidence, resolved owner questions, and a defensible metadata correction path.
