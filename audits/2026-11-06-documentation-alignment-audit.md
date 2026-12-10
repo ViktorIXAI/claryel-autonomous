@@ -97,3 +97,14 @@ This bounded pass re-inspected issue #25, the latest default-branch documentatio
 Observed from the audit file and issue discussion: the review remains explicitly partial; the 723-entry tree inventory was structural rather than an individual content audit; owner questions remain unresolved; CI and exact-tip workflow evidence are not independently sufficient to establish completion; and issue #13 still contains an explicit STOP order for FRESH100 execution. No benchmark, security, production, or historical artifact was changed in this checkpoint.
 
 Disposition: keep issue #25 open. This addendum is append-only and records the observation time and provenance without rewriting earlier findings. Remaining blockers are unchanged: comprehensive current-facing coverage, independently verified CI/link evidence, resolved owner questions, and a defensible current metadata correction path.
+
+
+## Scheduled evidence checkpoint — 2026-12-10 (04:25 CET; exact UTC observed)
+
+This bounded pass re-inspected issue #25, current repository metadata, recent commits, selected current-facing documentation, the append-only audit log, and exact-tip GitHub Actions evidence.
+
+Observed: issue #25 remains open; repository metadata still reports public visibility, default branch `main`, and administrator/push permissions. The audit remains explicitly partial, and its 723-entry inventory is structural rather than an individual content audit. Owner questions and GitHub About/topic wording remain unresolved.
+
+Exact-tip evidence for commit `a0c7eaa1a20dc19bdced51830a07e2158ad76004`: combined status returned no statuses; pull-request-triggered workflow lookup returned no runs; push-triggered runs returned `secret-scan` failure (run `48241208145`), while `contour self-tests` (run `48241208253`), `hard-v6 scoring contracts` (run `48241208153`), and `devsecops` (run `48241208249`) succeeded. This is not a green exact-tip verification because the security scan failed and combined status is empty.
+
+Disposition: no benchmark, source, workflow, security setting, production setting, historical artifact, or GitHub metadata was changed. Issue #25 remains open because independent completion criteria are not met. This addendum is append-only and preserves prior observations and provenance.
