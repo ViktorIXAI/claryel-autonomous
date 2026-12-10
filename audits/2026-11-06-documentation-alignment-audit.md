@@ -128,3 +128,14 @@ Observed latest default-branch tip: commit `bf5b037b47eb7784e51235f9a0771f3adad1
 Exact-tip evidence for `bf5b037b47eb7784e51235f9a0771f3adad188af`: combined status returned no statuses; push-triggered runs returned `contour self-tests` success (run `48484737507`), `devsecops` success (run `48484737365`), `hard-v6 scoring contracts` success (run `48484737430`), and `secret-scan` failure (run `48484737383`); pull-request-triggered lookup returned no runs. This is not a green exact-tip verification.
 
 Disposition: issue #25 remains open. The audit remains explicitly partial: the 723-entry inventory is structural rather than an individual content audit; owner questions remain unresolved; current About/topic wording is not corrected; and acceptance criteria are not independently satisfied. This addendum is append-only and preserves prior observations and provenance. No benchmark, source, workflow, security setting, production setting, historical artifact, or GitHub metadata was rewritten.
+
+
+## Scheduled evidence checkpoint — 2026-12-10 (08:25 CET; exact UTC observed)
+
+This bounded run re-inspected issue #25, the latest default-branch commits, selected documentation, current GitHub metadata, the append-only audit log, and exact-tip workflow evidence.
+
+Observed latest commit: `690031903488482ebbae11ea3c684bd7149b8193` (audit checkpoint, immediately preceding the current run); its parent `bf5b037b47eb7784e51235f9a0771f3adad188af` remains the latest unrelated daily-summary tip noted in the prior checkpoint. Repository metadata remains public, default branch `main`, with administrator/push permissions reported by the connected GitHub account. The description still uses autonomy-forward wording and topic `reproducible-research` remains present.
+
+Exact-tip evidence inspected for `bf5b037b47eb7784e51235f9a0771f3adad188af` remains unchanged from the prior checkpoint: push-triggered `contour self-tests`, `devsecops`, and `hard-v6 scoring contracts` succeeded; `secret-scan` failed; pull-request-triggered lookup returned no runs; combined status was empty. These facts do not constitute an independent green completion proof.
+
+Disposition: issue #25 remains open. The audit is still explicitly partial: the 723-entry inventory is structural rather than an individual content audit; owner questions remain unresolved; current About/topic wording is not corrected; and acceptance criteria are not independently satisfied. This addendum is append-only and preserves prior observations and provenance. No benchmark, source, workflow, security setting, production setting, historical artifact, or GitHub metadata was rewritten.
