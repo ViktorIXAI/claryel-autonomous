@@ -88,3 +88,12 @@ No frozen evidence, code, workflow, security policy, permissions or historical t
 | CI for latest observed commit | Combined commit statuses query returned `[]`; commit workflow-run query returned `[]` but its connector is limited to first-page PR-triggered runs; docs-freshness workflow is scheduled/manual | Medium, verification gap | **Unknown, not pass:** these queries cannot establish scheduled, push or manual Actions conclusions. No workflow was run or modified |
 
 **Preservation and authority:** issue #13 still contains explicit owner STOP for FRESH100 v1/v2; closed issue state does not authorize restarting it. No benchmark, CI, security settings, source code, historical records or private endpoint values were changed by this checkpoint. Remaining acceptance gaps include comprehensive content/metadata inventory, owner questions, primary timing evidence, independent score replication, CI/link execution evidence and security verification. Keep #25 open.
+
+
+## Scheduled evidence checkpoint — 2026-12-10 (03:25 CET; exact UTC observed)
+
+This bounded pass re-inspected issue #25, the latest default-branch documentation, the append-only audit log, issue #13, and current repository metadata. The repository remains public with default branch `main`, administrator/push permissions present, and GitHub About text still describing an “autonomously evolving” harness; topics still include `reproducible-research`. The current metadata and audit state do not by themselves establish neutral current-facing wording or completion.
+
+Observed from the audit file and issue discussion: the review remains explicitly partial; the 723-entry tree inventory was structural rather than an individual content audit; owner questions remain unresolved; CI and exact-tip workflow evidence are not independently sufficient to establish completion; and issue #13 still contains an explicit STOP order for FRESH100 execution. No benchmark, security, production, or historical artifact was changed in this checkpoint.
+
+Disposition: keep issue #25 open. This addendum is append-only and records the observation time and provenance without rewriting earlier findings. Remaining blockers are unchanged: comprehensive current-facing coverage, independently verified CI/link evidence, resolved owner questions, and a defensible current metadata correction path.
