@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-11
+
+See full write-up in `sources/daily/2026-12-11-self-evolution.md`.
+
+Selected four works focused on layered locked/evolvable harness evolution with ledger-guided single-layer edits and three-state gates, world-model lookahead for cost-efficient RSI, verification plateaus with retrospective verifier distillation, and verified harness + RSI with paired-replay and human approval for infrastructure optimization.
+
+Key practical takeaways for the harness:
+- Separate Locked Evaluation Layers from Evolvable Execution Layers; restrict proposals to single primary layer with pre-stated delta and ledger entry; apply three-state gate (Accept/Reject/Invalidate) on practice subset.
+- Use predictive multi-step lookahead (or simple scoring) to rank candidate patches and evaluate only high-value paths when budget is limited; log predicted vs observed for calibration.
+- Track coverage vs realized accuracy on multi-candidate runs; distill lightweight ranking from post-commit evidence (abstain on ambiguous) and gate selector updates on one-use held-out slices.
+- Strengthen stateful verification (retain context across compaction, evidence check before exit); validate general rule revisions via offline paired replay before human/external approval.
+
 ## Daily Summary 2026-12-10
 
 See full write-up in `sources/daily/2026-12-10-self-evolution.md`.
