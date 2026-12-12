@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-12
+
+See full write-up in `sources/daily/2026-12-12-self-evolution.md`.
+
+Selected four works focused on hypothesis-driven counterfactual testing of harness edits at divergence states (ASSAY), two-ledger control of collateral regressions (ErrorBook-RSI), task-conditioned model–harness composition for continual transfer (HarnessWeaver), and verified narrow-interface policies (eBPF-style).
+
+Key practical takeaways for the harness:
+- Localize candidate edits at the earliest reliable divergence state between passing and failing runs; require paired on/off continuation from that state before admission; gate on sequential held-out confirmation.
+- Maintain a two-ledger Error Book (gains-to-keep vs regressions-to-fix) and prefer surgical repair of top regressions under a noise-calibrated gate.
+- Attribute failures to executor vs harness vs joint; admit scoped revisions only after execution-based validation that tracks first-encounter transfer separately.
+- Prefer narrow typed hooks + pre-admission verification for control/policy changes over unrestricted rewrites.
+
 ## Daily Summary 2026-12-11
 
 See full write-up in `sources/daily/2026-12-11-self-evolution.md`.
