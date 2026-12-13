@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-13
+
+See full write-up in `sources/daily/2026-12-13-self-evolution.md`.
+
+Selected four works focused on verified repair-to-Experience distillation with approval gates (S-Code), multi-objective compositional harness evolution separating transferable mechanisms from adaptations (Harmony), empirical verification-layer design and independent-critic trade-offs, and organizational RSI of multi-agent role/coordination structures (ASGM).
+
+Key practical takeaways for the harness:
+- Distill short reusable Experiences from verified repair sequences (failing check → edit → pass) and require approval before ledger admission as untrusted context; measure call reduction and near-transfer.
+- Score proposals on multiple paired objectives and prefer non-dominated or factorized (general mechanism vs environment-specific) edits; flag single-objective regressions.
+- Prefer independent critic review (fresh context) for favorable accuracy-cost tradeoff before final admission of harness changes.
+- When multi-stage or multi-agent, make role composition and routing explicit and evolvable under paired evidence of reduced coordination failures.
+
 ## Daily Summary 2026-12-12
 
 See full write-up in `sources/daily/2026-12-12-self-evolution.md`.
