@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-14
+
+See full write-up in `sources/daily/2026-12-14-self-evolution.md`.
+
+Selected four works focused on layered locked/evolvable harness evolution with ledger-guided single-layer edits and three-state gates (SearchEvo), hypothesis-driven counterfactual testing of edits at divergence states (ASSAY), recoverability constraints on self-modifications (EvoUndo), and retrospective verifier distillation from post-commit evidence (RVD).
+
+Key practical takeaways for the harness:
+- Separate Locked Evaluation Layers from Evolvable Execution Layers; restrict proposals to single primary layer with pre-stated delta and ledger entry; apply three-state gate (Accept/Reject/Invalidate) on practice subset; measure tool reduction and transfer.
+- Localize candidate edits at the earliest reliable divergence state between passing and failing runs; require paired on/off continuation from that state before admission; gate on sequential held-out confirmation.
+- Require explicit recoverability check or snapshot of affected surfaces before ledger admission of self-modifications; flag capability-positive but non-recoverable mutations for human review.
+- Track oracle coverage vs realized accuracy on multi-candidate runs; distill lightweight ranking from post-commit evidence (abstain on ambiguous) and gate selector updates on one-use held-out slices.
+
 ## Daily Summary 2026-12-13
 
 See full write-up in `sources/daily/2026-12-13-self-evolution.md`.
