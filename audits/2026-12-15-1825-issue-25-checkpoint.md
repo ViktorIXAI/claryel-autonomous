@@ -7,7 +7,7 @@ This checkpoint is append-only and records only this run's observations. Histori
 - Repository: [ViktorIXAI/claryel-autonomous](https://github.com/ViktorIXAI/claryel-autonomous)
 - Issue: [#25](https://github.com/ViktorIXAI/claryel-autonomous/issues/25)
 - Issue state observed: **open**
-- Latest observed commit before this checkpoint: [02fc17ada2226efdc563fa25198c3a04d3f7bae](https://github.com/ViktorIXAI/claryel-autonomous/commit/02fc17ada2226efdc563fa25198c3a04d3f7bae)
+- Latest observed commit before this checkpoint: `02fc17ada2226efdc563fa25198c3a04d3f7bae` (recorded at the time as the observed tip; subsequently not resolvable as a repository commit)
 - Repository metadata observed: public repository, default branch `main`, connected account reports admin/maintain/push/pull/triage permissions.
 - Issue comment count observed: 903.
 
@@ -32,3 +32,8 @@ This checkpoint is append-only and records only this run's observations. Histori
 - Added this new dated append-only checkpoint only.
 - No deletion, silent rewrite, force-push, bypass, exemption, speculative remediation, security/production change, or frozen-artifact modification.
 - Issue #25 remains open pending independent verification of every acceptance criterion.
+
+
+## Append-only erratum — 2026-12-15 23:25 CET
+
+The historical checkpoint above recorded `02fc17ada2226efdc563fa25198c3a04d3f7bae` as the pre-checkpoint tip. A later GitHub commit lookup returned HTTP 422, `No commit found for SHA`; the repository link checker also returned HTTP 404 for that URL. The SHA text and original observation are retained, but it is not treated as a verified commit reference. This erratum corrects the navigability/verification status without deleting the contemporaneous record or inventing a replacement commit. The exact current branch history is established from the repository commits endpoint; see the subsequent audit records and commit links that resolve.
