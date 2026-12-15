@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-15
+
+See full write-up in `sources/daily/2026-12-15-self-evolution.md`.
+
+Selected four works focused on formal verification of harness control logic via a microkernel for async safety (vHarness), runtime SOP enforcement with machine-checked Lean contracts and plugin guards (TAP), an extensible evaluation framework separating research capability, SI, and RSI with Base–Near transfer controls (RSI-Compass), and generation-wise measurement showing that improver gains fluctuate rather than accumulate (Improving the Improver).
+
+Key practical takeaways for the harness:
+- Require a lightweight invariant checklist (unique tool-result pairing, post-cancellation revocation, budget mediation) logged in the ledger before admitting control-flow edits; measure residual unpaired or late-effect incidents under paired runs.
+- Prototype a narrow typed pre-admission gate for tool-call policies with differential-trace logging; gate updates on compliance rate without protected-subset regression.
+- Annotate autonomy cycles with RSI level and require a matched-budget evolved-vs-initial improver comparison on a held-out slice; log near-transfer separately and flag negative-transfer cases for operator review.
+- When evaluating multi-generation proposals, demand generation-wise improver isolation before treating cumulative gains as evidence of better RSI ability; log per-generation delta and variance.
+
 ## Daily Summary 2026-12-14
 
 See full write-up in `sources/daily/2026-12-14-self-evolution.md`.
