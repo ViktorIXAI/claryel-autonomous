@@ -1,0 +1,21 @@
+# Bounded audit checkpoint — issue #25
+
+- Observation time: 2026-12-16 03:25:15 Europe/Rome (2026-12-16T02:25:15Z).
+- Scope: issue #25 and accessible comment stream; latest main commits; repository metadata; README; evidence-preservation policy; version ledger; testing philosophy; prior audit checkpoint; issue #13 STOP order; exact-tip push workflows and sanitized job-step metadata.
+- Issue #25: OPEN; GitHub issue payload reports 916 comments; updated_at observed as 2026-12-16T01:26:28Z.
+- Latest main commit at inspection: 59474a7276f8ab97fb00075e8148c54b3a09f9e2 (2026-12-16T01:26:13Z), message "docs(audit): record 2026-12-16 0225 issue #25 evidence checkpoint".
+- Repository: public, unarchived, default branch main; connected permissions report admin/maintain/pull/push/triage. Repository object returns description "An AI-built, autonomously evolving harness for local language models. Self-testing, validation, error correction, and continuous improvement without model fine-tuning" and topics ai-safety, autonomous-agents, benchmark-harness, llm-evaluation, local-ai, reproducible-research. No metadata mutation made.
+- README: current-facing introduction describes a working engineering project, not a finished product; its 2026-12-06 "Status checked" is explicitly a historical snapshot requiring fresh verification. Earlier dated benchmark/index notes remain historical and qualify reported versus independently rescored claims.
+- docs/EVIDENCE-PRESERVATION.md: active policy requires append-only clarification, preservation of originals, separate UTC/local timestamps, explicit unknown/not_recorded values, and no silent changes to frozen/raw evidence.
+- versions/VERSIONS.md: heading remains "0.0.1.0 → 0.0.2.7", while its body includes 0.0.2.8. This chronology discrepancy remains unresolved; no version stamp or historical ledger entry was edited.
+- docs/TESTING-PHILOSOPHY.md: describes a practical evidence-oriented engineering project, not an academic program or standalone commercial product; synergy and forecasting are stated as hypotheses/future intentions, not established results.
+- Issue #13 remains CLOSED with its explicit owner STOP on FRESH100 v1/v2 work absent separate independent review and explicit owner GO. No benchmark work was performed.
+- Exact-tip push workflows for 59474a7276f8ab97fb00075e8148c54b3a09f9e2:
+  - contour self-tests: success, run 49692722736
+  - hard-v6 scoring contracts: success, run 49692722625
+  - devsecops: success, run 49692722774
+  - secret-scan: failure, run 49692722778
+- Sanitized job-step metadata for secret-scan run 49692722778: job "gitleaks"; pinned scanner installation succeeded; scanner self-test succeeded; "Scan current checkout" failed; sanitized failure step failed; branch/tag reporting was skipped. No raw scanner log, matched secret, path/value or unsanitized finding was accessed. The failure is unclassified and requires authorized maintainer-local disposition; it is not asserted to be either a confirmed exposed secret or a false positive.
+- Acceptance: NOT MET / NOT INDEPENDENTLY VERIFIED. Exact-tip secret-scan fails; raw finding disposition is unavailable; exhaustive item-by-item content coverage and complete path/claim/evidence/severity/disposition matrix remain unproven; owner disposition is outstanding; version-ledger chronology discrepancy remains unresolved.
+- Rationale: this checkpoint corrects the prior pending-CI status with completed exact-tip results and records safe job-step evidence without exposing scanner findings. No speculative security remediation was attempted.
+- Preservation: no historical material, benchmark data, frozen artifact, policy, workflow, production/security setting, repository metadata or prior audit entry was modified or deleted. No raw secrets accessed; no rerun, bypass, exemption, force-push or destructive action.
