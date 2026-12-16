@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-16
+
+See full write-up in `sources/daily/2026-12-16-self-evolution.md`.
+
+Selected four works focused on a unifying four-component + four-stage modular gated harness evolution framework (validated on SWE-bench Lite), reinforcement-style oracle-gated harness building for security repair (median 77% relative gains), verified repair-to-Experience distillation with approval gates (S-Code), and counterfactual divergence-state testing of harness edits (ASSAY). Broader influence from Hayek-inspired agent economies.
+
+Key practical takeaways for the harness:
+- Map every proposal to one of four editable components (context/state, control, action, verification/recovery) and enforce modular patches with paired held-out validation gates; log component diffs and token deltas.
+- Use statistical oracle gates on fixed held-out slices for harness edits; maintain plan ledgers of accepted/rejected edits.
+- Distill short Experiences from verified failure-edit-pass sequences and require explicit approval before ledger admission; measure call reduction and near-transfer.
+- Localize edits to earliest reliable divergence states and require counterfactual on/off continuations plus sequential confirmation.
+
 ## Daily Summary 2026-12-15
 
 See full write-up in `sources/daily/2026-12-15-self-evolution.md`.
