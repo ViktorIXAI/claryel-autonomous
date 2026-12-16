@@ -56,3 +56,45 @@ The repository metadata call in this pass confirms identity, visibility, archive
 Issue #13 was re-fetched and remains CLOSED with its owner STOP order: no FRESH100 v1/v2 work absent independent review and a separate explicit owner GO. No benchmark was run. No source, frozen benchmark, score, historical record, workflow, security policy, secret, agent permission, repository metadata or production setting was changed.
 
 Acceptance remains **NOT MET / NOT INDEPENDENTLY VERIFIED**: the secret-scan failure is unresolved; full item-by-item content coverage is absent; the complete repository-wide contradiction matrix is not complete; owner decisions remain open; the daily docs workflow result is not established; and the final exact-HEAD CI cannot be green until the new audit commit has its own verified workflow results.
+
+
+## Follow-up verification — 2026-12-16 14:25 CET (13:25:30Z)
+
+This section is appended after the earlier 13:25 snapshot; no earlier text or historical evidence is replaced.
+
+### Exact audit-commit CI disposition
+
+The current observed audit commit remains `5e1f3a83da770ea8d46e5bc2b2a53bf8a009fea6`. Its push-triggered runs are now complete:
+
+| Workflow | Run | Conclusion |
+|---|---:|---|
+| Contour self-tests | [49796253180](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49796253180) | success |
+| Hard-v6 scoring contracts | [49796252974](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49796252974) | success |
+| DevSecOps | [49796252976](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49796252976) | failure |
+| Secret-scan | [49796252977](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49796252977) | failure |
+
+The earlier 13:27 comment recorded three workflows as still running. This section supersedes that *status observation only*; it does not edit that comment.
+
+### Newly classified DevSecOps failure
+
+The DevSecOps run's `static-qa` job (job ID `153416373404`) was inspected via its job log. The failing contract is the online link checker:
+
+- `scripts/check_links.py` checked **232 links across 921 Markdown files**.
+- Its only reported external-link finding was `ACKNOWLEDGMENTS.md` → `https://buymeacoffee.com/strataengine`, HTTP **403**.
+- `scripts/qa/check_links_test.py` then failed the “real repository must pass the checker (online)” assertion because of that response.
+- The separate docs-policy push check completed **PASS**. Thus this DevSecOps failure is not evidence that the README's historical status date caused the push check to fail.
+- The README's `Status checked: 2026-12-06` is still explicitly annotated as a historical snapshot. The scheduled `--daily` mode separately applies a one-day age threshold. A scheduled-run query for this exact commit returned no run; no daily-workflow pass/fail is claimed.
+
+The referenced URL is a support link in the Strata acknowledgments section. An HTTP 403 can reflect access policy, anti-automation or an unavailable resource; it does **not** by itself prove the destination is dead or that the attribution is false. No replacement URL or text change was made because an alternative destination has not been independently established. The exact source context is preserved in `ACKNOWLEDGMENTS.md` (blob `9ac3c6bbc386a1da2b209ca8bfcee09e5989a2e0`).
+
+### Secret-scan remains a separate unresolved failure
+
+The Gitleaks job (job ID `153416372470`) reports checkout, pinned installation and scanner self-test successful; `Scan current checkout` failed; branch/tag reporting was skipped. No raw scanner log, finding path, matched text or secret value was fetched. This is not classified as either confirmed exposure or false positive. Authorized maintainer-local disposition remains required.
+
+### Current bounded disposition
+
+- Three of four exact-commit workflows are **not** green: contour and hard-v6 succeeded; DevSecOps and Secret-scan failed.
+- The DevSecOps failure is now attributed to one HTTP 403 response from the Strata support link, not to the daily README freshness check.
+- No repository content was changed to suppress or bypass either failure.
+- No benchmark was run; issue #13's STOP remains in force.
+- Acceptance remains **NOT MET / NOT INDEPENDENTLY VERIFIED**. Repository-wide item-by-item content coverage, complete contradiction dispositions, owner decisions and authorized Secret-scan classification remain open.
