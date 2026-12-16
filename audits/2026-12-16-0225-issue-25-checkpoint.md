@@ -1,0 +1,24 @@
+# Bounded audit checkpoint — issue #25
+
+- Observation time: 2026-12-16 02:25:15 Europe/Rome (2026-12-16T01:25:15Z).
+- Scope: current issue and full accessible comment stream; latest default-branch commits; repository metadata; README, evidence-preservation policy and version ledger; prior audit checkpoint and initial audit; issue #13 STOP order; exact-tip Actions runs and safe job-step summaries.
+- Issue #25: OPEN; 914 comments; issue updated_at observed as 2026-12-16T00:26:09Z.
+- Latest main commit at inspection: 5f622bddea748a089d80a249097084488a29d5a1 (2026-12-16T00:26:02Z), message "docs(audit): add 2026-12-16 0125 issue #25 checkpoint".
+- Repository: public, not archived, default branch main; connected permissions report admin/maintain/pull/push/triage.
+- Current repository metadata returned by the repository object includes description: "An AI-built, autonomously evolving harness for local language models. Self-testing, validation, error correction, and continuous improvement without model fine-tuning" and topics: ai-safety, autonomous-agents, benchmark-harness, llm-evaluation, local-ai, reproducible-research.
+- Metadata correction to earlier checkpoint wording: the current repository fetch in this run DID expose description and topics. Earlier checkpoint statements that the connected metadata response did not expose About/topics are stale for this observation/API response. This does not resolve owner disposition or authorize changing those values; no metadata mutation was made.
+- README read from main. It explicitly labels its "Status checked: 2026-12-06" as a historical snapshot requiring fresh verification, and its current-facing preface distinguishes indexed/reported claims from independent benchmark re-score. I did not bump that date because doing so without completing the evidence review would falsely imply a new review.
+- docs/EVIDENCE-PRESERVATION.md read from main. It requires append-only clarification, retaining originals, recording UTC and local time separately, using not_recorded/unknown rather than reconstructing missing provenance, and forbids silent changes to frozen/raw evidence.
+- versions/VERSIONS.md read from main. Its heading remains "0.0.1.0 → 0.0.2.7"; the body records historical contour/tooling entries including 0.0.2.8. The discrepancy is retained as an unresolved chronology/documentation question; no version stamp was changed.
+- Issue #13 was fetched and remains CLOSED with its explicit owner STOP: FRESH100 v1 rejected; no reruns or v2 inference until independent review and separate explicit owner GO. No benchmark work was performed.
+- Exact-tip push workflows for 5f622bddea748a089d80a249097084488a29d5a1:
+  - devsecops: success, run 49683320382
+  - contour self-tests: success, run 49683320299
+  - hard-v6 scoring contracts: success, run 49683320138
+  - secret-scan: failure, run 49683320172
+  - pages build/deployment: success, run 49683318680 (dynamic event, not counted as a push acceptance check)
+- Safe job-step metadata for secret-scan run 49683320172: job "gitleaks"; scanner self-test succeeded; "Scan current checkout" failed; sanitized failure step failed. No raw scanner log, matched secret, path/value or unsanitized finding was accessed. The failure remains unclassified and requires maintainer-local disposition.
+- Latest scheduled docs-freshness run inspected: run 49674060247 on aad2b8719812fa0cbb4fd3ce0230b984c2f067eb; its "Check public docs are current and simple" step failed. This is a scheduled run on an older SHA, not the current exact-tip push CI; the job summary alone does not establish the precise underlying finding.
+- Acceptance: NOT MET / NOT INDEPENDENTLY VERIFIED. Exact-tip secret-scan fails; maintainer-local raw finding disposition is unavailable; exhaustive item-by-item content coverage and a complete path/claim/evidence/severity/disposition matrix are unproven; owner questions and metadata disposition remain open; the version-ledger chronology discrepancy remains unresolved.
+- Rationale: this addendum records fresh exact-tip evidence and corrects an earlier overbroad statement about metadata visibility, while preserving the original checkpoint as a historical observation. No speculative security remediation was attempted.
+- Preservation: no historical material, benchmark data, frozen artifact, policy, workflow, production/security setting, repository metadata or prior audit entry was modified or deleted. No raw secrets accessed; no rerun, bypass, exemption, force-push or destructive action.
