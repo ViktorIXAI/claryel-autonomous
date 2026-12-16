@@ -98,3 +98,38 @@ The Gitleaks job (job ID `153416372470`) reports checkout, pinned installation a
 - No repository content was changed to suppress or bypass either failure.
 - No benchmark was run; issue #13's STOP remains in force.
 - Acceptance remains **NOT MET / NOT INDEPENDENTLY VERIFIED**. Repository-wide item-by-item content coverage, complete contradiction dispositions, owner decisions and authorized Secret-scan classification remain open.
+
+
+## Follow-up verification — 2026-12-16 20:25 CET (19:25Z)
+
+This is a new append-only observation. Earlier entries and historical conclusions are retained unchanged.
+
+### Fresh issue, repository, branch and metadata reads
+- Issue #25 was fetched directly: **OPEN**, 934 comments at the time of this read; acceptance text unchanged. The latest prior audit comment is [#7781326916](https://github.com/ViktorIXAI/claryel-autonomous/issues/25#issuecomment-7781326916).
+- Repository object confirms ID `1441571133`, public visibility, not archived, default branch `main`, and connected admin/maintain/push/pull/triage permissions.
+- The current REST repository metadata endpoint directly returned description: “An AI-built, autonomously evolving harness for local language models. Self-testing, validation, error correction, and continuous improvement without model fine-tuning”. Topics currently returned: `ai-safety`, `autonomous-agents`, `benchmark-harness`, `llm-evaluation`, `local-ai`, `reproducible-research`. This freshly confirms the previously recorded metadata; no metadata edit was made because the audit owner question calls for a reviewed neutral replacement, not an improvised wording.
+- `main` still points to `5ce350661e6bb399f3a0f40a077a0332852ef09f`, authored/committed 2026-12-16T13:26:32Z. The commit remains reported as unsigned by GitHub (`verified=false`, reason `unsigned`).
+- Recursive Git tree for that exact SHA returned 3,103 entries with `truncated=false`. This differs by one from the prior recorded 3,102-entry snapshot. It proves structural tree enumeration only, not content review of all entries.
+- Workflow `.github/workflows/docs-freshness.yml` is confirmed `active`; the workflow metadata read does not establish a successful scheduled run. No scheduled-run result is claimed.
+- Direct branch-protection read returned HTTP 403 `Resource not accessible by integration`. Therefore branch-protection state is **not freshly verified in this pass**; earlier observations are retained as historical snapshots only.
+
+### Exact-HEAD push CI
+Fresh query for push-event runs on `5ce350661e6bb399f3a0f40a077a0332852ef09f` returned:
+| Workflow | Run | Conclusion |
+|---|---:|---|
+| Contour self-tests | [49807512064](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49807512064) | success |
+| Hard-v6 scoring contracts | [49807511901](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49807511901) | success |
+| DevSecOps | [49807511985](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49807511985) | success |
+| Secret-scan | [49807512014](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49807512014) | failure |
+
+The earlier DevSecOps HTTP 403 link-check finding belongs to parent commit `5e1f3a83`; it must not be carried forward as a current failure. Secret-scan remains unclassified. No raw scanner log, finding path, matched text or secret value was accessed.
+
+### Bounded disposition
+- The current exact-HEAD push CI is 3/4 successful; Secret-scan remains the sole failed workflow in this four-workflow set.
+- Selected documentation was re-read, including README, AGENTS.md, Evidence Preservation, Testing Philosophy, VERSIONS.md, CITATION.cff, the 2026-12-16 research summary and this addendum. The dated scope notes continue to distinguish historical snapshots from current verification.
+- The research summary still needs primary-source page/section verification for its quantitative claims.
+- The complete item-by-item content inventory and full repository-wide contradiction matrix remain incomplete.
+- Issue #13 remains subject to its STOP order; no benchmark was run.
+- No historical material, benchmark data, workflow, security policy, secrets, metadata, agent permissions or production settings were changed.
+
+**Acceptance remains NOT MET / NOT INDEPENDENTLY VERIFIED. Issue #25 remains OPEN.** This addendum is an evidence refresh, not a claim of exhaustive coverage or completion.
