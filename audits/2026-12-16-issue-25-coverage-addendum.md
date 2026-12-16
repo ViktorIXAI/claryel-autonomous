@@ -133,3 +133,37 @@ The earlier DevSecOps HTTP 403 link-check finding belongs to parent commit `5e1f
 - No historical material, benchmark data, workflow, security policy, secrets, metadata, agent permissions or production settings were changed.
 
 **Acceptance remains NOT MET / NOT INDEPENDENTLY VERIFIED. Issue #25 remains OPEN.** This addendum is an evidence refresh, not a claim of exhaustive coverage or completion.
+
+
+## Follow-up verification — 2026-12-16 21:25 CET (20:25:17Z)
+
+This is a new append-only observation after commit `d4abc097ee885444200194759945287f1762a01a`. Prior entries remain unchanged.
+
+### Fresh state and history
+- Issue #25 was fetched directly: **OPEN**, 935 comments before this entry; acceptance text is unchanged.
+- Repository object: ID `1441571133`, public, unarchived, default branch `main`; connected repository permissions report admin/maintain/push/pull/triage.
+- Recent commit search identifies `d4abc097ee885444200194759945287f1762a01a` as latest `main) history item, titled “docs(audit): append 20:25 CET exact-tip issue #25 verification”. Its changed-file list contains only this audit addendum. The preceding `5ce35066` remains the parent audit checkpoint, not the current tip.
+- The raw repository metadata endpoint freshly confirms the About description remains “An AI-built, autonomously evolving harness for local language models. Self-testing, validation, error correction, and continuous improvement without model fine-tuning”; topics remain `ai-safety`, `autonomous-agents`, `benchmark-harness`, `llm-evaluation`, `local-ai`, `reproducible-research`. No metadata edit was made because a neutral replacement still requires an owner-reviewed wording decision.
+- Branch-protection read returned HTTP 403 `Resource not accessible by integration`; current protection state is therefore **not verified**.
+- `.github/workflows/docs-freshness.yml` was re-read: workflow is active by repository workflow metadata in the prior check and declares scheduled cron `20 3 * * *` plus `workflow_dispatch`; the workflow file itself does not prove a successful scheduled run.
+
+### Exact-tip push CI for `d4abc097ee885444200194759945287f1762a01a`
+Fresh push-event workflow query returned four completed runs:
+| Workflow | Run | Conclusion |
+|---|---:|---|
+| Contour self-tests | [49884397332](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49884397332) | success |
+| Hard-v6 scoring contracts | [49884397310](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49884397310) | success |
+| DevSecOps | [49884397366](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49884397366) | success |
+| Secret-scan | [49884397268](https://github.com/ViktorIXAI/claryel-autonomous/actions/runs/49884397268) | failure |
+
+The Secret-scan job metadata (job ID `153728298561`) confirms checkout, pinned Gitleaks installation and scanner self-test succeeded; “Scan current checkout” failed; branch/tag reporting was skipped; the sanitized-summary step failed the job. No raw scanner log, finding path, matched text or secret value was fetched. The failure remains **unclassified**, not evidence by itself of a confirmed credential exposure or a false positive. Authorized maintainer-local disposition remains required.
+
+### Current bounded disposition
+- Exact-tip CI is **3/4 successful**; Secret-scan is the sole failure among these four workflows.
+- `docs/TESTING-PHILOSOPHY.md` and `docs/EVIDENCE-PRESERVATION.md` were re-read. The former explicitly frames this as practical evidence-oriented engineering, not an academic program or standalone commercial product; the latter requires append-only correction and preservation of original evidence.
+- `versions/VERSIONS.md` retains its dated 2026-11-08 scope note distinguishing the historical chronology through 0.0.2.8 from later published adoption decisions; this is not treated as an unexplained contradiction.
+- Issue #13 was fetched directly and remains closed with the explicit STOP order for FRESH100 v1/v2. No benchmark was run.
+- The current exact-tip recursive tree was not fetched in this pass; prior 3,103-entry, `truncated=false` evidence applies to the previously observed tree only and is not silently carried forward to this new commit.
+- The full item-by-item content inventory, complete contradiction matrix, primary-source verification for research-summary quantitative claims, and owner decisions on metadata remain incomplete.
+
+**Acceptance remains NOT MET / NOT INDEPENDENTLY VERIFIED. Issue #25 remains OPEN.** No historical material, benchmark data, security policy, secrets, workflow definitions, production settings or GitHub metadata were changed in this pass.
