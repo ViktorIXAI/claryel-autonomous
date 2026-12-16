@@ -1,0 +1,22 @@
+# Bounded audit checkpoint — issue #25
+
+- Observation time: 2026-12-16 01:25:28 Europe/Rome (2026-12-16T00:25:28Z).
+- Scope: fresh issue status, latest commit search, repository metadata/permissions, README, evidence-preservation policy, version ledger, prior audit checkpoint, issue-comment audit stream, issue #13 STOP gate, recursive Git tree and exact-tip push workflows.
+- Issue #25: OPEN; fetched current issue record reports 913 comments and updated_at 2026-12-15T23:27:01Z.
+- Repository: public, not archived, default branch main; connected permissions admin/maintain/pull/push/triage.
+- Latest commit at inspection: aad2b8719812fa0cbb4fd3ce0230b984c2f067eb (2026-12-15T23:26:19Z), message "docs(audit): append erratum for unresolved historical commit reference".
+- Latest prior audit checkpoint read: audits/2026-12-15-2325-issue-25-checkpoint.md (blob 7f82eb01181753f714f509dd8a11cc9b854940b7).
+- Documentation read: README.md, docs/EVIDENCE-PRESERVATION.md (blob 426664d5759de79d95e15ac709110ad859cda316), versions/VERSIONS.md (blob 8738afba898d497ff046f9ea7e9516cfc1901c0e).
+- Preservation policy requires append-only clarification, original evidence retention, explicit unknown/not_recorded values, provenance and no silent changes.
+- Issue #13 STOP order inspected. It prohibits FRESH100 execution/reruns absent separate explicit owner GO; this run performed no benchmark work.
+- Recursive Git tree response was fetched, but its large response was truncated in this inspection output; no exhaustive item-by-item content coverage is claimed from it.
+- Exact-tip push workflows for aad2b8719812fa0cbb4fd3ce0230b984c2f067eb:
+  - contour self-tests: success, run 49673733581
+  - secret-scan: failure, run 49673733565
+  - devsecops: success, run 49673733648
+  - hard-v6 scoring contracts: success, run 49673733549
+- GitHub repository metadata endpoint exposes visibility, default branch and permissions, but not About description or topics. Current About/topics values and owner disposition remain unverified; no metadata change made.
+- Acceptance: NOT MET / NOT INDEPENDENTLY VERIFIED. Exhaustive per-file content coverage and a complete contradiction/evidence disposition remain unproven; owner questions including About/topics remain open; exact-tip CI is not fully green because secret-scan failed; maintainer-local raw disposition for secret-scan findings is unavailable through this audit.
+- Security: the failure is recorded as a workflow result only. No secret values were fetched, copied, published or inferred; no bypass, exemption, rerun or speculative remediation attempted.
+- Rationale: this checkpoint records fresh exact-tip evidence and separates verified workflow conclusions from unresolved documentation/security questions. The prior erratum commit is present in latest commit history; no duplicate correction was made.
+- Preservation: no historical material, benchmark data, frozen artifact, policy, workflow, production/security setting or prior audit entry was modified or deleted. No force-push or destructive action.
