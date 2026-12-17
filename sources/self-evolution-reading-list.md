@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-17
+
+See full write-up in `sources/daily/2026-12-17-self-evolution.md`.
+
+Selected four works focused on a stateful Verified Harness with offline paired-replay RSI for inference infrastructure (Anydev-Auto, large measured speedups), independent operator verification to block silent numerical errors in self-hosted RSI (Armil), information-theoretic + calibrated semantic gates against harness overfitting and spurious shortcuts, and a DAG-based benchmark separating transferable embodied RSI from memorization (RoboRSIBench). Broader influence from Recursive Collective Intelligence limits on multi-agent teams.
+
+Key practical takeaways for the harness:
+- Strengthen stateful verification (retain context across compaction, evidence check before exit) and require offline paired-replay validation of general rule revisions before approval and ledger admission.
+- Add an independent verification gate (separate context or deterministic checker) plus versioned snapshots for self-modifications that affect execution semantics or numerical behavior; log silent-error rejection.
+- Prototype an information-complexity / shortcut filter (edit size, omitted-check detection, low-entropy rejection) on proposals and measure OOD transfer separately from in-suite gain.
+- Annotate cycles with transfer type (direct vs near) and require matched held-out transfer measurement before promoting experience or rule changes.
+
 ## Daily Summary 2026-12-16
 
 See full write-up in `sources/daily/2026-12-16-self-evolution.md`.
