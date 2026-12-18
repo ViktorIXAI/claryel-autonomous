@@ -1,4 +1,4 @@
-# Contour version chronology (`0.0.1.0 → 0.0.2.7`)
+# Contour version chronology (`0.0.1.0 → 0.0.2.8`)
 
 The current public version format is four digits: `A.B.C.D`.
 
