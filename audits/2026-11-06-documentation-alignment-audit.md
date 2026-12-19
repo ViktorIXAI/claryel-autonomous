@@ -247,3 +247,38 @@ Two attempted reads using incorrect case/path variants (`docs/DOCUMENTATION-POLI
 Acceptance remains NOT MET. Outstanding: measurable per-file content-review coverage across the full tree and current-facing GitHub surfaces; a complete contradiction matrix with path, claim, evidence, severity and disposition; safe classification/remediation of Secret-scan; authorized About/Topics correction path; independent release/citation provenance reconciliation; owner-question dispositions; exact-final-HEAD Docs/link/security checks including Docs Freshness; and independently accessible branch-protection evidence. Structural inventory or repeated checkpoint prose does not satisfy content coverage or the contradiction matrix.
 
 No source file other than this additive audit checkpoint was changed in this pass; no code, benchmark, frozen artifact, secret, workflow, security control, permission, production setting, version, date or historical material was altered. No work was delegated. Keep #25 OPEN until every acceptance criterion is independently demonstrated.
+
+
+## Exact-tip follow-up — 2026-12-19 08:25Z (09:25 Europe/Rome)
+
+**Disposition: acceptance NOT MET; issue #25 remains OPEN.** This append-only checkpoint records fresh direct reads after the 07:25Z checkpoint. It supersedes only the prior checkpoint's pending CI observation; it does not rewrite it.
+
+### Issue, tip, audit history
+- Direct issue fetch: #25 remains OPEN; 995 comments before this checkpoint. The complete comments endpoint returned 995 entries; newest prior audit checkpoint is #7863102438. Earlier comments were not edited.
+- Recent commit search identifies 50c5708a5ca24dd57bec8e74dfdbc9e6935fb1e8 as current observed main HEAD, commit time 2026-12-19T07:25:58Z. Its message is docs(audit): append 2026-12-19 07:25Z exact-tip checkpoint.
+- The audit file was fetched at blob b9880689406f50a2acd0a299fe859f6c5a76cd2f; prior 07:25Z checkpoint is present at EOF. No other document or historical record was changed in this follow-up.
+
+### Exact-HEAD CI, now completed
+Push-workflow lookup for 50c5708a5ca24dd57bec8e74dfdbc9e6935fb1e8 returned four completed runs:
+- Contour self-tests: run 50459723997, SUCCESS.
+- Hard-v6 scoring contracts: run 50459724062, SUCCESS.
+- DevSecOps: run 50459724037, SUCCESS.
+- Secret-scan: run 50459724007, FAILURE.
+
+This resolves the prior checkpoint's QUEUED observation. The Secret-scan failure remains unclassified; no candidate secret content was accessed. The three successful workflows do not make the overall security check green. No Docs Freshness run for this exact SHA was found in the returned push-workflow set; absence here is not proof that no scheduled run exists.
+
+### Fresh repository metadata and permissions
+Direct public REST repository read at https://api.github.com/repos/ViktorIXAI/claryel-autonomous confirms repository ID 1441571133, public visibility, main default branch, unarchived state, homepage https://www.claryel.com, and pushed_at 2026-12-19T07:25:58Z. Current Description is: “An AI-built, autonomously evolving harness for local language models. Self-testing, validation, error correction, and continuous improvement without model fine-tuning”. Current Topics are ai-safety, autonomous-agents, benchmark-harness, llm-evaluation, local-ai, and reproducible-research. Connected permissions report admin, maintain, push, pull and triage. The metadata is now freshly observed; no About/Topics mutation was attempted because no explicit metadata-write operation is exposed by the connected GitHub tools.
+- GET /branches/main/protection returned HTTP 403 Resource not accessible by integration; branch protection therefore remains UNKNOWN, not absent.
+- GET /rulesets?per_page=100 returned []. This does not substitute for the unavailable branch-protection response.
+
+### Fresh document checks
+- README.md blob 9f564651f97fa3517cbb2475987adcdbf753b675: README says its digest/index reconciliation is not raw-output validation; its public status date requires substantive review under policy.
+- docs/documentation-policy.md blob 8af72dc46aff69ed47a9ae44f16bf3aa97982b78: five substantive judgments are required before changing the status date; historical quotes/citations must not be silently rewritten.
+- docs/TESTING-PHILOSOPHY.md blob 2661288458cd9902b40627c4d8d0878eb20af073: distinguishes measured findings from hypotheses, future intentions and commercial delivery.
+- versions/VERSIONS.md blob 5f5f3b6b12d95cd08278d90053d0dc77bc2fbb01: chronology explicitly ends at 0.0.2.8; 0.0.2.8 retains contour behavior 0.0.2.7.
+- docs/EVIDENCE-PRESERVATION.md blob 426664d5759de79d95e15ac709110ad859cda316: preservation is prospective; missing historical metadata must not be reconstructed.
+- .hermes-single-writer-STOP remains active at blob 437f251ef96ab151f3340851706e987ba428823f; do not commit/push hard-v6-p0-fix, do not recreate 44a6146, wait for BOSS.
+
+### Acceptance gaps and disposition
+The repository's public Description and Topics are now confirmed current, but they remain a policy-alignment question requiring an authorized metadata update path. Acceptance is still NOT MET: measurable per-file content-review coverage across the full tree and current issues/PRs/templates/workflows/dashboard; complete contradiction matrix with path, claim, evidence, severity and disposition; safe Secret-scan classification/remediation; release/citation provenance reconciliation; owner-question dispositions; exact-final-HEAD docs/link/security checks including Docs Freshness; and independently accessible branch-protection evidence remain outstanding. Structural tree enumeration is not content-review coverage. No benchmark, source, workflow, security control, permission, production setting, version, date, STOP-controlled material or historical evidence was altered in this follow-up. No work was delegated. Keep #25 OPEN until every acceptance criterion is independently demonstrated.
