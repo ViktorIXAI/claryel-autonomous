@@ -282,3 +282,38 @@ Direct public REST repository read at https://api.github.com/repos/ViktorIXAI/cl
 
 ### Acceptance gaps and disposition
 The repository's public Description and Topics are now confirmed current, but they remain a policy-alignment question requiring an authorized metadata update path. Acceptance is still NOT MET: measurable per-file content-review coverage across the full tree and current issues/PRs/templates/workflows/dashboard; complete contradiction matrix with path, claim, evidence, severity and disposition; safe Secret-scan classification/remediation; release/citation provenance reconciliation; owner-question dispositions; exact-final-HEAD docs/link/security checks including Docs Freshness; and independently accessible branch-protection evidence remain outstanding. Structural tree enumeration is not content-review coverage. No benchmark, source, workflow, security control, permission, production setting, version, date, STOP-controlled material or historical evidence was altered in this follow-up. No work was delegated. Keep #25 OPEN until every acceptance criterion is independently demonstrated.
+
+
+## Exact-tip contradiction-matrix supplement — 2026-12-19T13:25:16Z (14:25:16 Europe/Rome)
+
+**Disposition: issue #25 acceptance NOT MET; keep OPEN.** This is a bounded, evidence-linked supplement to the partial audit, not a claim of repository-wide coverage. It records only contradictions and scope gaps directly supported by the files and API responses read in this pass. It does not revise any earlier finding.
+
+### Exact observed state
+- Issue #25 fetched directly: OPEN; GitHub reports 1,000 comments. The newest audit comment at inspection is [#7867009498](https://github.com/ViktorIXAI/claryel-autonomous/issues/25#issuecomment-7867009498), timestamp 2026-12-19T12:25:52Z.
+- Latest commit search (committer-date descending, 10 results): 279a7c81ca2f3351337f9d59cecbedfb84c4bc22, timestamp 2026-12-19T08:26:18Z. No later commit was returned.
+- Repository ID 1441571133; public, unarchived, default branch main; normalized connected metadata reports admin/maintain/push/pull/triage. This endpoint did not expose Description, Homepage, Topics, pushed_at or branch-protection state in this pass; these fields are not freshly verified here.
+- Issue #13 was fetched directly and is CLOSED with state reason not_planned; its body retains the explicit owner STOP for FRESH100 v1/v2. Closure does not authorize restarting that work.
+
+### Evidence-linked contradiction and scope matrix
+
+| Path / surface | Current observed claim or rule | Conflicting evidence / scope | Severity | Disposition |
+|---|---|---|---|---|
+| README.md — status date | Status checked: 2026-12-06 (historical snapshot; version and run status require fresh verification) | docs/documentation-policy.md requires a status date no older than one day and five substantive review judgments before updating it. On 2026-12-19 the displayed date is 13 days old. The README itself explicitly calls it historical. | Medium: daily freshness policy mismatch; blind date bump would be misleading | Open; do not bump date. Complete all five required judgments and exact evidence checks before changing the status line; otherwise record the failing policy check as a blocker. |
+| README.md — current version | README calls contour gate 0.0.2.56 ADOPTED (2026-11-08). | versions/VERSIONS.md explicitly titles its chronology 0.0.1.0 → 0.0.2.8; CHANGELOG.md scopes the 0.0.2.56 statement to an author-published loop-only paired pool, not a tagged release, independently replayed full-bank result or general guarantee. | High if read as a current complete release ledger or independent validation | Clarified evidence scope, unresolved current release. Preserve all claims; reconcile tags, stamped artifacts, current README and release records before naming a latest verified release. |
+| CITATION.cff — version/date | version: 0.0.2.5; date-released: 2026-11-01. | Its first line explicitly marks version/authorship fields as historical metadata, not verified latest-release claims. README and CHANGELOG describe later contour observations. | Medium: citation consumers may mistake historical metadata for current release | Open; preserve. Do not update until a canonical release/tag and authorship provenance are independently reconciled. |
+| docs/documentation-policy.md — link-check claims | Earlier policy text says GitHub Actions/pre-push perform online link checking. | Its dated 2026-11-20 clarification narrows the scheduled docs-freshness job to local links in three documents and says it skips HTTP(S); a separate selftest workflow contains online link checking, whose presence does not prove a pass for any SHA. | Medium: readers may overstate CI coverage | Clarified by existing dated addendum. Future reports must cite exact workflow, run, job and SHA; do not describe docs-freshness alone as external-link validation. |
+| .github / Secret-scan on HEAD | Push runs for HEAD 279a7c81: Contour 50465181946 SUCCESS; Hard-v6 50465181973 SUCCESS; DevSecOps 50465181992 SUCCESS; Secret-scan 50465181949 FAILURE. | Job steps show checkout, pinned Gitleaks install and scanner self-test succeeded; current-checkout scan failed; all-branches/tags scan was skipped; sanitized-summary step failed. This identifies the failing stage, not whether the finding is real or false positive. | Critical security gate | Blocked / unclassified. Do not expose candidate secret content or bypass the gate. A maintainer must classify safely and provide sanitized evidence of resolution before acceptance. |
+| GitHub About / Topics / branch protection | Current normalized get_repo response provides identity, visibility, default branch, archive state and permissions only. | It does not provide Description, Homepage, Topics or branch-protection evidence in this pass. Earlier comments contain historical observations, not a fresh read in this run. | Medium: current public wording and branch controls remain unverified | Unknown, not pass. Obtain a metadata-capable authorized read/write path and independently accessible branch-protection evidence; do not infer from omitted fields. |
+
+### Fresh document provenance
+- README.md: blob 9f564651f97fa3517cbb2475987adcdbf753b675.
+- docs/documentation-policy.md: blob 8af72dc46aff69ed47a9ae44f16bf3aa97982b78.
+- versions/VERSIONS.md: blob 5f5f3b6b12d95cd08278d90053d0dc77bc2fbb01.
+- CHANGELOG.md: blob 65f8a42350ae9429a476ccd113d439056bf285d7.
+- CITATION.cff: blob e15f849aa1d4e497cb212d60f9bd1ed9bf49b9dd.
+- docs/EVIDENCE-PRESERVATION.md: blob 426664d5759de79d95e15ac709110ad859cda316.
+- .hermes-single-writer-STOP: blob 437f251ef96ab151f3340851706e987ba428823f.
+- This audit file before this append: blob 52e37ad564caf1d54b51cf3c038668cb2d730032.
+
+### Acceptance disposition
+This supplement adds a concrete, evidence-linked contradiction matrix for the reviewed paths, but it does not satisfy the required full-tree/current-surface content coverage, full matrix, owner-question dispositions, release/citation reconciliation, authorized metadata correction, exact-final-HEAD Docs Freshness and online link verification, safe Secret-scan classification, or independent branch-protection evidence. The 3,107-entry structural inventory previously reported is not per-file content review. No benchmark, source code, workflow, security control, permission, production setting, version, status date, raw result, frozen artifact or historical record was changed. No STOP-controlled work was performed and nothing was delegated.
