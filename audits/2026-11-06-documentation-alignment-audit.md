@@ -212,3 +212,38 @@ The direct repository metadata read confirms identity, visibility, default branc
 Still outstanding: (1) measurable per-file content-review coverage across the repository tree and current issues/PRs/templates/workflows/dashboard; (2) complete contradiction matrix with path, claim, evidence, severity and disposition; (3) safe classification/remediation path for Secret-scan; (4) authorized metadata correction route; (5) release/citation provenance reconciliation; (6) owner questions and disposition; (7) exact-final-HEAD docs/link/security verification including Docs Freshness; and (8) independently accessible branch-protection evidence. Structural tree enumeration alone is not content-review coverage.
 
 No safe source correction beyond this additive evidence checkpoint was justified. Preserve all earlier evidence and keep #25 OPEN until every acceptance criterion is independently demonstrated.
+
+
+## Exact-tip follow-up — 2026-12-19 07:25Z (08:25 Europe/Rome)
+
+**Disposition: acceptance NOT MET; issue #25 remains OPEN.** This append-only checkpoint records fresh issue, repository, commit, document and CI reads. It does not claim exhaustive repository content coverage.
+
+### Fresh state and repository metadata
+- Direct issue fetch: #25 OPEN, 994 comments before this checkpoint; title and acceptance text unchanged. Complete comment history fetched; latest prior audit entry is #7862336770 (07:25 Europe/Rome). Prior comments were not edited.
+- Repository fetch: ID 1441571133; public, unarchived; default branch `main`; connected permissions report admin, maintain, push, pull and triage. The normalized repository object does not expose Description, Topics, Homepage or branch protection. Those values are not asserted as freshly checked here.
+- Recent commit search: current observed HEAD `a324e8e4cdea1714eaf6fe19f0a9f1c0d703ba05`, commit time 2026-12-19T06:25:47Z. Preceding commits are `9e956d27fcab784b08e982f6465021027afbe7c3` (06:11:59Z), `e27cde10a180ca59eecb7e291cd6e815e755e61b` (06:10:55Z), and `af2668152084209c035b440805d1acf0c5811d95` (05:26:13Z). The two 06:10/06:11 commits concern a daily self-evolution summary and reading-list update, not corrections authored for issue #25.
+
+### Exact-HEAD CI for a324e8e
+Fresh push-workflow lookup returned four completed runs:
+- Contour self-tests: run 50454245442, SUCCESS.
+- Hard-v6 scoring contracts: run 50454245601, SUCCESS.
+- DevSecOps: run 50454245470, SUCCESS.
+- Secret-scan: run 50454245530, FAILURE.
+
+The combined-status endpoint returned an empty statuses array; it is not an aggregate green result. Secret-scan failure remains unclassified. No candidate secret contents were accessed. These results apply to the observed exact HEAD `a324e8e`; they do not prove Docs Freshness ran on that SHA.
+
+### Fresh document reads
+- `README.md`: blob `9f564651f97fa3517cbb2475987adcdbf753b675`. It distinguishes dated digest-index reconciliation from raw-output or independent benchmark validation and preserves historical dated addenda.
+- `docs/documentation-policy.md`: blob `8af72dc46aff69ed47a9ae44f16bf3aa97982b78`. It requires five substantive review judgments before updating the README status date and explicitly prohibits silently rewriting historical quotes/citations.
+- `docs/TESTING-PHILOSOPHY.md`: blob `2661288458cd9902b40627c4d8d0878eb20af073`. It distinguishes measured findings from hypotheses, future intentions, and commercial delivery.
+- `versions/VERSIONS.md`: blob `5f5f3b6b12d95cd08278d90053d0dc77bc2fbb01`. Its heading scopes the chronology through 0.0.2.8; 0.0.2.8 records contour behavior 0.0.2.7.
+- `CHANGELOG.md`: blob `65f8a42350ae9429a476ccd113d439056bf285d7`. Its 0.0.2.56 statement is scoped to an author-published loop-only paired-pool observation, not an independently replayed full-bank result or general guarantee.
+- `CITATION.cff`: blob `e15f849aa1d4e497cb212d60f9bd1ed9bf49b9dd`; its top comment explicitly marks version/date fields as historical metadata.
+- `.hermes-single-writer-STOP`: blob `437f251ef96ab151f3340851706e987ba428823f`; STOP remains active: do not commit/push `hard-v6-p0-fix`, do not recreate `44a6146`, wait for BOSS.
+
+Two attempted reads using incorrect case/path variants (`docs/DOCUMENTATION-POLICY.md`, `VERSIONS.md`) returned 404; the correct canonical paths above were then read successfully. These 404s are path-resolution errors, not evidence that the documents are absent.
+
+### Acceptance gaps and disposition
+Acceptance remains NOT MET. Outstanding: measurable per-file content-review coverage across the full tree and current-facing GitHub surfaces; a complete contradiction matrix with path, claim, evidence, severity and disposition; safe classification/remediation of Secret-scan; authorized About/Topics correction path; independent release/citation provenance reconciliation; owner-question dispositions; exact-final-HEAD Docs/link/security checks including Docs Freshness; and independently accessible branch-protection evidence. Structural inventory or repeated checkpoint prose does not satisfy content coverage or the contradiction matrix.
+
+No source file other than this additive audit checkpoint was changed in this pass; no code, benchmark, frozen artifact, secret, workflow, security control, permission, production setting, version, date or historical material was altered. No work was delegated. Keep #25 OPEN until every acceptance criterion is independently demonstrated.
