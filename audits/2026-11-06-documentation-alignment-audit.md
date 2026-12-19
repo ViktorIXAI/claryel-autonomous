@@ -139,3 +139,44 @@ Observed latest commit: `690031903488482ebbae11ea3c684bd7149b8193` (audit checkp
 Exact-tip evidence inspected for `bf5b037b47eb7784e51235f9a0771f3adad188af` remains unchanged from the prior checkpoint: push-triggered `contour self-tests`, `devsecops`, and `hard-v6 scoring contracts` succeeded; `secret-scan` failed; pull-request-triggered lookup returned no runs; combined status was empty. These facts do not constitute an independent green completion proof.
 
 Disposition: issue #25 remains open. The audit is still explicitly partial: the 723-entry inventory is structural rather than an individual content audit; owner questions remain unresolved; current About/topic wording is not corrected; and acceptance criteria are not independently satisfied. This addendum is append-only and preserves prior observations and provenance. No benchmark, source, workflow, security setting, production setting, historical artifact, or GitHub metadata was rewritten.
+
+
+
+## Scheduled evidence checkpoint — 2026-12-19T05:25:15+01:00 (2026-12-19T04:25:15Z)
+
+This bounded checkpoint records direct connected reads of issue #25, its complete comment history, recent commits, repository metadata exposed by the normalized repository endpoint, current documentation, the append-only audit file, and exact-HEAD push workflow runs. No benchmark was run and no work was delegated.
+
+### Issue, repository and history
+- Issue #25 is OPEN. The issue fetch reported 992 comments; the complete comments endpoint returned 992 records. Latest prior checkpoint: [#7860800782](https://github.com/ViktorIXAI/claryel-autonomous/issues/25#issuecomment-7860800782).
+- Repository ID `1441571133`; public, unarchived; default branch `main`; connected repository permissions include admin/maintain/push/pull/triage, and collaborator permission for ViktorIXAI is `admin`.
+- Recent commit search (committer-date descending) and direct commit fetch identify HEAD `d8f23e2357b8bcc5986784ded12a5a83bd1d58ff`, created `2026-12-18T19:26:13Z`. Its complete diff changes only the `versions/VERSIONS.md` chronology heading from 0.0.2.7 to 0.0.2.8, matching the existing row. No deletion; no duplicate correction was made.
+- The normalized repository endpoint in this pass does not expose Description, Topics, Homepage, pushed_at or branch-protection state. The last direct public metadata observation remains the prior issue checkpoint #7860800782; those fields are not claimed as freshly re-verified here. Branch protection remains unknown.
+
+### Documentation read and provenance
+- `README.md`: blob `9f564651f97fa3517cbb2475987adcdbf753b675`.
+- `docs/documentation-policy.md`: blob `8af72dc46aff69ed47a9ae44f16bf3aa97982b78`.
+- `docs/TESTING-PHILOSOPHY.md`: blob `2661288458cd9902b40627c4d8d0878eb20af073`.
+- `docs/EVIDENCE-PRESERVATION.md`: blob `426664d5759de79d95e15ac709110ad859cda316`.
+- `versions/VERSIONS.md`: blob `5f5f3b6b12d95cd08278d90053d0dc77bc2fbb01`.
+- `CITATION.cff`: blob `e15f849aa1d4e497cb212d60f9bd1ed9bf49b9dd`.
+- `CHANGELOG.md`: blob `65f8a42350ae9429a476ccd113d439056bf285d7`.
+- `.hermes-single-writer-STOP`: blob `437f251ef96ab151f3340851706e987ba428823f`.
+- This audit file before this append: blob `66a44eda9b986ddf6118461ef4619be0089ee9e2`.
+
+The README's 2026-11-17 digest reconciliation explicitly says it checks published index entries, not raw outputs or independent benchmark validity. Its `Status checked: 2026-12-06` is a historical snapshot. The documentation policy requires five substantive human review judgments before a status-date update; the scheduled `docs-freshness` command is structural and is not a substitute. No date was bumped.
+
+The version chronology is explicitly historical through 0.0.2.8, not a complete register of subsequent contour revisions. The CHANGELOG scopes its 2026-11-08 0.0.2.56 statement as an author-published loop-only paired-pool observation, not an independently replayed full-bank result, general guarantee, production deployment or tagged release. `CITATION.cff` retains historical date/version fields and its temporal-scope annotation. These statements have distinct temporal and evidentiary scopes; no version, date, citation or score was changed.
+
+### Exact-HEAD CI evidence
+For `d8f23e2357b8bcc5986784ded12a5a83bd1d58ff`, the push-triggered workflow lookup returned:
+- `contour self-tests`: success, run `50371294004`;
+- `hard-v6 scoring contracts`: success, run `50371293975`;
+- `devsecops`: success, run `50371294134`;
+- `secret-scan`: failure, run `50371294236`.
+
+The combined-status endpoint returned an empty statuses array. This is not a green aggregate status. The known Secret-scan run has a failed checkout scan despite successful tool installation/self-test; the cause remains unclassified. No secret contents were extracted. The scheduled Docs Freshness workflow has no confirmed run on this exact SHA in the inspected evidence. No rerun or benchmark was initiated.
+
+### Disposition and remaining acceptance gaps
+Acceptance remains **NOT MET**; keep issue #25 OPEN. The 723-entry inventory recorded in the early audit is structural, not an individual content audit. Still open: measurable content coverage across the tree and current-facing GitHub surfaces; a complete contradiction matrix with evidence/severity/disposition; safe classification of Secret-scan; an authorized correction path for GitHub About/topics; independent release/citation provenance review; exact-tip Docs/link/security verification; owner questions; and branch-protection verification.
+
+The STOP file still says not to commit/push `hard-v6-p0-fix` or recreate `44a6146`; this checkpoint did neither. No code, workflow, security control, permission, production setting, frozen artifact, raw benchmark result, prior audit entry or Git history was changed. This paragraph is an append-only audit addendum; unavailable historical metadata remains unknown rather than reconstructed.
