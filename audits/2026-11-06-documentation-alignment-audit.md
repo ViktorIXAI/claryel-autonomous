@@ -180,3 +180,35 @@ The combined-status endpoint returned an empty statuses array. This is not a gre
 Acceptance remains **NOT MET**; keep issue #25 OPEN. The 723-entry inventory recorded in the early audit is structural, not an individual content audit. Still open: measurable content coverage across the tree and current-facing GitHub surfaces; a complete contradiction matrix with evidence/severity/disposition; safe classification of Secret-scan; an authorized correction path for GitHub About/topics; independent release/citation provenance review; exact-tip Docs/link/security verification; owner questions; and branch-protection verification.
 
 The STOP file still says not to commit/push `hard-v6-p0-fix` or recreate `44a6146`; this checkpoint did neither. No code, workflow, security control, permission, production setting, frozen artifact, raw benchmark result, prior audit entry or Git history was changed. This paragraph is an append-only audit addendum; unavailable historical metadata remains unknown rather than reconstructed.
+
+
+## Exact-tip follow-up — 2026-12-19 06:25Z (07:25 Europe/Rome)
+
+**Disposition: issue #25 remains OPEN; acceptance is NOT MET.** This checkpoint follows the prior 05:25Z audit and records subsequent repository activity without attributing unrelated commits to the audit.
+
+### Fresh repository and issue state
+- Issue #25 was fetched directly and is OPEN. GitHub reported 993 comments before this checkpoint. The full comment history was fetched; prior checkpoints remain unchanged.
+- Repository ID 1441571133; public, unarchived; default branch `main`; connected permissions report admin/maintain/push/pull/triage.
+- Recent commit search now shows HEAD `9e956d27fcab784b08e982f6465021027afbe7c3` (2026-12-19T06:11:59Z), preceded by `e27cde10a180ca59eecb7e291cd6e815e755e61b` (06:10:55Z), then audit commit `af2668152084209c035b440805d1acf0c5811d95` (05:26:13Z). The two newer commits update the self-evolution reading list and add a daily summary; they are not audit corrections.
+- The 9e956d2 diff changes only `sources/self-evolution-reading-list.md`, adding a dated 2026-12-19 summary and four practical takeaways. This is recorded as repository activity, not validated as a complete literature review by this audit.
+
+### Exact-HEAD push CI for 9e956d2
+Fresh workflow lookup returned four completed runs:
+- Contour self-tests: run 50452950717, SUCCESS.
+- Hard-v6 scoring contracts: run 50452950842, SUCCESS.
+- DevSecOps: run 50452950766, SUCCESS.
+- Secret-scan: run 50452950747, FAILURE.
+
+The Secret-scan remains a blocker. Its finding/cause was not inspected or classified in this pass; no candidate secret content was accessed. Do not infer either confirmed leakage or false positive from the conclusion alone.
+
+### Current document evidence
+At ref `9e956d27fcab784b08e982f6465021027afbe7c3`, direct file reads returned these unchanged blob identities: README.md `9f564651f97fa3517cbb2475987adcdbf753b675`; docs/documentation-policy.md `8af72dc46aff69ed47a9ae44f16bf3aa97982b78`; docs/TESTING-PHILOSOPHY.md `2661288458cd9902b40627c4d8d0878eb20af073`; versions/VERSIONS.md `5f5f3b6b12d95cd08278d90053d0dc77bc2fbb01`; CITATION.cff `e15f849aa1d4e497cb212d60f9bd1ed9bf49b9dd`; CHANGELOG.md `65f8a42350ae9429a476ccd113d439056bf285d7`; .hermes-single-writer-STOP `437f251ef96ab151f3340851706e987ba428823f`.
+
+README still explicitly scopes its digest counts as index observations rather than raw-output validation and preserves historical dated addenda. Documentation policy still requires substantive human review before changing the status date. VERSIONS.md chronology ends at 0.0.2.8 and CHANGELOG explicitly says it is not a complete later-revision ledger. CITATION.cff marks its version/date as historical. The STOP file remains active: do not commit/push `hard-v6-p0-fix`, do not recreate `44a6146`, wait for BOSS. No version, date, benchmark, security, production or STOP-controlled material was changed.
+
+### Metadata and remaining acceptance
+The direct repository metadata read confirms identity, visibility, default branch, archived state and connected permissions, but this normalized response does not expose Description, Topics, Homepage, pushed_at or branch protection. Prior direct metadata evidence in earlier checkpoints must not be presented as a fresh observation. Branch protection remains unknown; the previously observed 403 is not evidence that protection is absent.
+
+Still outstanding: (1) measurable per-file content-review coverage across the repository tree and current issues/PRs/templates/workflows/dashboard; (2) complete contradiction matrix with path, claim, evidence, severity and disposition; (3) safe classification/remediation path for Secret-scan; (4) authorized metadata correction route; (5) release/citation provenance reconciliation; (6) owner questions and disposition; (7) exact-final-HEAD docs/link/security verification including Docs Freshness; and (8) independently accessible branch-protection evidence. Structural tree enumeration alone is not content-review coverage.
+
+No safe source correction beyond this additive evidence checkpoint was justified. Preserve all earlier evidence and keep #25 OPEN until every acceptance criterion is independently demonstrated.
