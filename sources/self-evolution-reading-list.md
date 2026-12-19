@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-19
+
+See full write-up in `sources/daily/2026-12-19-self-evolution.md`.
+
+Selected four works focused on explicit nested-loops RSI infrastructure with sealed held-out evaluation and snapshots (Recurva), Pareto-guided multi-objective harness optimization with experience distillation (NavRSI), quality-constrained token-efficiency RSI on fixed models, and anytime-valid certificate gates with versioned harnesses around a frozen base (SEA).
+
+Key practical takeaways for the harness:
+- Separate method-visible feedback from sealed held-out evaluation; require immutable snapshots and event logs for nested proposals before ledger admission.
+- Score proposals on multi-objective Pareto (utility/cost/safety) and distill short per-objective experience entries; pilot-screen before full evaluation.
+- Add quality-constrained token/cost gates; prefer measure-then-revise and log deltas under paired runs.
+- Prototype anytime-valid certificates against a fixed error budget with versioned harness snapshots and self-repair selection by measured fix-rate.
+
 ## Daily Summary 2026-12-17
 
 See full write-up in `sources/daily/2026-12-17-self-evolution.md`.
