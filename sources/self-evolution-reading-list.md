@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-20
+
+See full write-up in `sources/daily/2026-12-20-self-evolution.md`.
+
+Selected four works focused on formal verification of async-safety kernels (vHarness), continual task-conditioned harness composition with first-encounter transfer (HarnessWeaver), quality-constrained token-efficiency RSI on fixed models, and controlled evidence that optimized single-agent systems often match or beat multi-agent systems on strong models. Broader note on social-norm formation as a potential structural prior.
+
+Key practical takeaways for the harness:
+- Require a lightweight invariant checklist (unique tool-result pairing, post-cancellation revocation, budget mediation) logged in the ledger before admitting control-flow edits; measure residual unpaired or late-effect incidents under paired runs.
+- Maintain a typed component pool and log successful model–harness assemblies as reusable playbooks; attribute failures to executor/harness/joint and track first-encounter transfer separately before ledger admission.
+- Add quality-constrained token/cost gates; accept revisions only if quality holds and cost decreases under paired runs; prefer measure-then-revise.
+- Before spawning subagents, require paired same-compute comparison showing advantage; prefer single-context modular workflows unless evidence of contamination or early stopping.
+
 ## Daily Summary 2026-12-19
 
 See full write-up in `sources/daily/2026-12-19-self-evolution.md`.
