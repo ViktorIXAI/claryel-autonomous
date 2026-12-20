@@ -69,3 +69,12 @@ Claryel Autonomous itself is **not being developed as a product to sell**. Separ
 **Our guiding question:** Under imperfect tasks, imperfect evaluation and continuously changing technology, what combination of local and cloud AI can deliver a reliably verified result, at what cost, and with what limitations?
 
 This document describes a research direction. Only linked experiment artifacts and independently checkable evidence establish what has actually been demonstrated.
+
+
+## Current-facing wording clarification — 2026-12-20T02:25Z
+
+This dated clarification preserves the opening sentence above as originally published; it does not silently rewrite the historical wording. For current-facing descriptions, apply `docs/documentation-policy.md`: describe this repository as **open engineering experimentation**, a working harness and an evidence/measurement record. Do not use “open engineering research project” as the repository's current public category or imply academic status, formal study-program status, scientific conclusions, validated forecasting, or established local/cloud synergy. The word “research” remains appropriate where it accurately describes a question, hypothesis, external source, historical quotation, or future direction; this note does not rename or erase those contexts.
+
+**Reason and evidence:** the opening paragraph currently calls Claryel Autonomous “an open engineering research project”; the active Documentation Policy says to describe the project as open engineering experimentation and prohibits academic/research self-labels in current project descriptions. This additive note resolves the current-facing interpretation while preserving the original sentence and its Git provenance. It does not assert that every other file or GitHub surface has been reviewed.
+
+**Provenance:** source file `docs/TESTING-PHILOSOPHY.md`; pre-change blob `2661288458cd9902b40627c4d8d0878eb20af073`; review/publication timestamp `2026-12-20T02:25:00Z`; historical source wording retained; no benchmark, result, version, security setting, permission, or production configuration changed.
