@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-21
+
+See full write-up in `sources/daily/2026-12-21-self-evolution.md`.
+
+Selected four works focused on bidirectional policy-harness co-optimization with alternation (DuetHarness), brain-oriented memory consolidation for RSI (BoRSI), robustness of RSI under silent environment changes (RSI-Drift), and information-theoretic + calibrated semantic gates against harness overfitting. Broader influence from complementary learning systems in cognitive science.
+
+Key practical takeaways for the harness:
+- Alternate harness proposals with re-evaluation under the frozen model on historical + current versions; require mutual non-regression before admission.
+- Annotate experiences with applicability boundaries and shared-relation anchors; consolidate before promotion.
+- Add diagnostic re-runs of mastered tasks to detect silent shifts; gate further evolution on stability.
+- Apply information-complexity / omitted-check filters to proposals; measure OOD separately.
+
 ## Daily Summary 2026-12-20
 
 See full write-up in `sources/daily/2026-12-20-self-evolution.md`.
@@ -219,7 +231,6 @@ Key practical takeaways for the harness:
 - Annotate RSI level and protected constraints before meta-edits.
 - Localize repair to the first unreliable step after a mastered prefix.
 - Flag skill rewrites that discard external evidence outside the model prior.
-
 
 ## Scope clarification — 2026-12-21T05:25:16Z
 
