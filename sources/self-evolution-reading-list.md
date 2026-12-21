@@ -219,3 +219,10 @@ Key practical takeaways for the harness:
 - Annotate RSI level and protected constraints before meta-edits.
 - Localize repair to the first unreliable step after a mastered prefix.
 - Flag skill rewrites that discard external evidence outside the model prior.
+
+
+## Scope clarification — 2026-12-21T05:25:16Z
+
+This file is a curated index of third-party publications and possible engineering questions. “Scientific” in the historical title describes the external literature's subject matter; it does not classify this repository as an academic research program or claim scientific conclusions. The phrase “autonomous agent” in the opening describes the intended software reader/workflow, not an assertion of unbounded autonomy, independent authority, or permission to modify production systems. All proposed takeaways remain hypotheses until separately implemented, permission-reviewed, and supported by this repository's own evidence. This scope note follows the current-facing wording rules in `docs/documentation-policy.md` and the preservation rules in `docs/EVIDENCE-PRESERVATION.md`; the original title and opening text are retained unchanged.
+
+**Provenance:** reviewed at 2026-12-21T05:25:16Z; source path `sources/self-evolution-reading-list.md`; pre-change blob `2c303836669cfc1c10c06df46954d0bf19e80eb4`; inspected base commit `2d815392eb63444b296d5d1d22fb73cfb6c0fd80`; historical text retained; no benchmark, version, security policy, or execution permission changed. This is a scoped clarification, not a claim of repository-wide coverage.
