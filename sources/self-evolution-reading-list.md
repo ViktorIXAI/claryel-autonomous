@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-23
+
+See full write-up in `sources/daily/2026-12-23-self-evolution.md`.
+
+Selected four works focused on hierarchical task decomposition with causal failure attribution and checkpointed search trees (TreeHarness), closed-loop scientific experimentation for dual-scored harness improvement with independent confirmation (RAS), persistent self-evolving organizational structures with cost-benefit evolution and turnover resilience (Organizational AGI), and role-separated formal verification with assumption provenance and counterexamples (FormalEcon). Broader influence from systems engineering, scientific methodology, sociology/organizational theory, and economics/formal methods.
+
+Key practical takeaways for the harness:
+- Add hierarchical condition tracking and failure-attribution entries to the autonomy ledger; store paired (failed, successful) alternatives from the same checkpoint as evidence.
+- For research or diagnostic loops, adopt dual scoring (discovery vs prediction quality) + independent-run confirmation gates before ledger admission; enforce answer-guard isolation.
+- Treat persistent shared structures (roles, handoff rules, shared memory) as first-class objects with cost-benefit justification and turnover resilience checks.
+- Strengthen independent auditor / external evidence requirements with assumption-provenance links for high-stakes claims.
+
 ## Daily Summary 2026-12-22
 
 See full write-up in `sources/daily/2026-12-22-self-evolution.md`.
