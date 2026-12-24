@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-24
+
+See full write-up in `sources/daily/2026-12-24-self-evolution.md`.
+
+Selected four works focused on a unifying modular framework with gated evolution across four editable components (Harnesses That Improve Themselves), behavioral rubrics as an implementation-agnostic interface with hierarchical provenance memory (RHE), self-induced livelock from compaction with predictive onset rules and a progress governor (Self-Induced Livelock), and formally verified microkernel isolation of async-safety logic (vHarness). Broader influence from systems engineering (modular + microkernel isolation), cognitive science (rubric-based experience consolidation), and control/concurrency theory (progress certificates).
+
+Key practical takeaways for the harness:
+- Map current process to four editable components; require diagnosis from paired traces + held-out/replay validation before ledger admission.
+- Extract and store behavioral rubrics (desired behavior + context + boundaries + evidence) with provenance links; retrieve similar historical rubrics as proposal context.
+- Add a progress governor that treats only novel tool-output text or novel writes as progress; calibrate compaction triggers against working-set size and log onset predictions with outcomes.
+- Maintain a lightweight async-safety invariant checklist (tool-result pairing, post-cancel revocation, budget mediation) and measure residual incidents under paired runs.
+
 ## Daily Summary 2026-12-23
 
 See full write-up in `sources/daily/2026-12-23-self-evolution.md`.
@@ -39,4 +51,3 @@ Key practical takeaways for the harness:
 - Annotate experiences with applicability boundaries and shared-relation anchors; consolidate before promotion.
 - Add diagnostic re-runs of mastered tasks to detect silent shifts; gate further evolution on stability.
 - Apply information-complexity / omitted-check filters to proposals; measure OOD separately.
-
