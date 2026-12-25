@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-25
+
+See full write-up in `sources/daily/2026-12-25-self-evolution.md`.
+
+Selected four works focused on dual-scored closed-loop scientific harness improvement with independent confirmation and answer guards (RAS), reference-trajectory credit assignment with dual quality/performance gates against forgetting and shortcuts (HarnessEvolve), empirical non-emergence of accumulating Recursive Harness Improvement (RHI) in creator-executor co-evolution, and measured verifier strength plus recoverability as preconditions for unattended updates. Broader influence from scientific methodology, systems reliability engineering, and cognitive limits on recursive attribution.
+
+Key practical takeaways for the harness:
+- Add dual scoring (discovery vs quality) + independent-run confirmation before ledger admission for research loops; enforce answer isolation.
+- Where verifiable, log reference-aligned first-divergence evidence and require quality + non-regression gates.
+- Track improver-generation performance separately and freeze when gains do not accumulate under paired evaluation.
+- Measure verifier strength against reference cases and require snapshot recoverability before any unattended change.
+
 ## Daily Summary 2026-12-24
 
 See full write-up in `sources/daily/2026-12-24-self-evolution.md`.
