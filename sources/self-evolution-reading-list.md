@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-26
+
+See full write-up in `sources/daily/2026-12-26-self-evolution.md`.
+
+Selected four works focused on empirical held-out RSI lift for recursive harness revision (RSIBench), complementary learning systems with fast-stage locality gates against negative flips and slow-stage promotion (CLS-RSI), implementation-agnostic behavioral rubrics with hierarchical provenance and cross-environment transfer (RHE), and hypothesis-guided distinguishing experiments for selective repair. Broader influence from cognitive science (CLS theory) and systems verification.
+
+Key practical takeaways for the harness:
+- Log an explicit held-out / transfer delta (“RSI lift” analogue) before multi-round autonomy admission; flag non-transfer.
+- Add a fast-stage locality gate measuring negative flips on paired failure + solved probes; promote to core only after slow-stage held-out non-regression.
+- Extract, store, and retrieve behavioral rubrics with provenance as proposal context.
+- Require explicit hypothesis + distinguishing paired evidence for targeted repairs; log predicted vs observed.
+
 ## Daily Summary 2026-12-25
 
 See full write-up in `sources/daily/2026-12-25-self-evolution.md`.
