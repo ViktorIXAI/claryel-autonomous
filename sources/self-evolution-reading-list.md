@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-27
+
+See full write-up in `sources/daily/2026-12-27-self-evolution.md`.
+
+Selected four works focused on modular plug-and-play evolution with scale-to-internalize pipelines (RSI-Galaxy), multi-objective Pareto frontier navigation with per-objective skill distillation (NavRSI), ordered code-then-policy-then-LM decision architectures with runtime guards and shields (The Harness), and experience-graph retrieval for contextualized tool transitions (RING-Nav). Broader influence from systems engineering (modular fixed loops, Pareto multi-objective), control/safety engineering (ordered hierarchies with shields), and cognitive science (experience graphs and skill bases).
+
+Key practical takeaways for the harness:
+- Pin core invariants in a fixed main loop; evolve only selective modules under bounded, isolated revisions with explicit coverage logging.
+- Track multi-objective metrics (quality, safety, cost) and require Pareto non-regression before ledger admission.
+- Introduce ordered fast-path guards/shields that reduce unnecessary model queries; log residual query rates.
+- Maintain a lightweight experience/skill store of contextualized outcomes for retrieval as proposal context, gated by paired evidence.
+
 ## Daily Summary 2026-12-26
 
 See full write-up in `sources/daily/2026-12-26-self-evolution.md`.
