@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-28
+
+See full write-up in `sources/daily/2026-12-28-self-evolution.md`.
+
+Selected four works focused on Lean-checked harness contracts with counterexample-driven production repairs (KiroLean), two-loop recursive improvement of the improver with structured mechanism evidence and parent-policy inheritance (RSI-Kernel), large-scale Practice→Freeze→Transfer benchmarking of embodied RSI harnesses under distribution shifts (RUA-Arena), and second-order diagnostic inquiry to suppress first-order thrashing in verification workflows (SO-RSI). Broader influence from formal methods/theorem proving, systems optimization, and robotics/control under shifts.
+
+Key practical takeaways for the harness:
+- Strengthen invariant checks with executable differential or counterexample evidence before ledger admission of repairs.
+- Separate mechanism evidence store from search policy; distill rules for outer-loop initialization under paired non-regression.
+- Explicitly log transfer / RSI-lift under shifts and freeze artifacts for held-out evaluation.
+- Monitor for first-order thrashing signals and require second-order causal evidence for structural changes.
+
 ## Daily Summary 2026-12-27
 
 See full write-up in `sources/daily/2026-12-27-self-evolution.md`.
