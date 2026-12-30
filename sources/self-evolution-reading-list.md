@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-30
+
+See full write-up in `sources/daily/2026-12-30-self-evolution.md`.
+
+Selected three works focused on memory-access harness evolution with failure classification via probes and dual-split promotion (StreamEvolve), adaptive modification scope via atomic decomposition, initial probes, and feedback-driven freeze/unfreeze (SEAMS), and abstraction-conjecture-recursion with testable simulators for domains lacking ground truth (Spatial-RSI). Broader influence from systems engineering (scope control and modular stability) and cognitive/spatial reasoning (tested structural accumulation).
+
+Key practical takeaways for the harness:
+- Classify failures as repairable access/interface issues vs. fundamental limits using controlled probes and reruns before ledger admission.
+- Maintain an adaptive modification scope of atomic components (editable/frozen/fixed) initialized by probes and updated on regression or new repair needs; require paired non-regression on disjoint splits.
+- For domains without cheap verifiers, inject lightweight testable abstractions or simulators as confirmation gates for conjectures.
+- Log scope changes, failure classifications, and hypothesis outcomes with paired evidence in the autonomy ledger.
+
 ## Daily Summary 2026-12-28
 
 See full write-up in `sources/daily/2026-12-28-self-evolution.md`.
