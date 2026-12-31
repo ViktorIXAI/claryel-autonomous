@@ -4,6 +4,18 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2026-12-31
+
+See full write-up in `sources/daily/2026-12-31-self-evolution.md`.
+
+Selected four works focused on transferable experimental know-how via multi-level shared memory of workflows/tool coordination/lessons (eSPIRIT), 4D contract verification with pre/post critic checks distinguishing prediction vs execution errors and RSI skill distillation (E5prit), anytime-valid certificate gates confining modifications around a frozen base (SEA), and paired anytime-valid commit evaluation that bounds false commits under optional stopping (PACE). Broader influence from experimental methodology (tacit know-how transfer), systems verification (contracts and statistical gates), and cognitive memory structures.
+
+Key practical takeaways for the harness:
+- Distill and version know-how with provenance; require paired non-regression for inheritance/transfer.
+- Add lightweight pre/post contract or verification checks for critical steps; log predicted vs observed mismatches.
+- Strengthen ledger admission with anytime-valid or paired statistical gates that emit certificates and bound false commits; maintain recoverability.
+- Log all gate decisions, certificates, and distilled know-how entries with paired evidence.
+
 ## Daily Summary 2026-12-30
 
 See full write-up in `sources/daily/2026-12-30-self-evolution.md`.
