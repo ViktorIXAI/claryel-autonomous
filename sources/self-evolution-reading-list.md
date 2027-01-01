@@ -4,6 +4,19 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2027-01-01
+
+See full write-up in `sources/daily/2027-01-01-self-evolution.md`.
+
+Selected four works focused on cost-effective harness self-evolution via support-DAG opportunity discovery and Hybrid Gating (EvoCost), measured-evidence memory that counters variance confounds with independent retests (EviMap), bounded two-tempo RSI with strict same-world promotion and scope separation (Cadence), and multi-agent RSI with provenance case graphs, optimistic integration, and closed-loop repair (Polyphony). Broader influence from systems engineering (dependency and scope control), experimental methodology (paired retests and overall-gain separation), and multi-agent coordination.
+
+Key practical takeaways for the harness:
+- Add cost-aware discovery (skip/collapse/batch via dependency graphs) and require paired quality non-regression + cost reduction before ledger admission.
+- Mandate independent retests of original harness on failure cases; maintain a measured-evidence map separating overall gains from individual fixes.
+- Enforce strict paired superiority on identical worlds/seeds for persistent changes; keep promotion rules outside proposer scope.
+- Extend ledger with provenance links for multi-edit changes; experiment with optimistic batch checks + reopen-on-regression.
+- Log all gate decisions, dependency evidence, retest rates, and cost/quality deltas with paired evidence.
+
 ## Daily Summary 2026-12-31
 
 See full write-up in `sources/daily/2026-12-31-self-evolution.md`.
