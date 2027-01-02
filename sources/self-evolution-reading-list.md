@@ -4,6 +4,19 @@ This file collects key papers on agent harness self-evolution and related scient
 
 Daily dated summaries live under sources/daily/.
 
+## Daily Summary 2027-01-02
+
+See full write-up in `sources/daily/2027-01-02-self-evolution.md`.
+
+Selected four works focused on safety-gated RSI that bounds new errors relative to rerun variability and evaluates the improver itself (ClinEvolve), recoverability verification of mutations across counterfactual states with state grounding and recovery-language expressivity (EvoUndo), independent completion gates with proved termination, hash-chained ledger, and mutant-tested non-vacuity (Bounded Loops), and explicit held-out RSI-lift measurement showing uneven transfer (RSIBench). Broader influence from systems verification/reliability engineering (independent gates, recoverability witnesses, proved bounds), experimental methodology (held-out lift, new-error vs variability, mutant testing), and clinical safety engineering (multi-endpoint gates).
+
+Key practical takeaways for the harness:
+- Add multi-endpoint safety gates that measure newly introduced failures on previously correct cases against rerun variability; require snapshot/version archive before admitting improver self-modifications.
+- Require independent recoverability checks on counterfactual states before ledger admission; capture witnesses and reject non-recoverable capability gains.
+- Introduce independent completion gates outside worker write scope; record verdicts in append-only hash-chained ledger section; audit gates for vacuity and self-attestation.
+- Compute and log explicit RSI-lift (held-out score delta) for multi-round cycles; treat training-task gains as necessary but not sufficient.
+- Log all gate decisions, recoverability strata, new-error rates, attempt budgets, and lift metrics with paired evidence.
+
 ## Daily Summary 2027-01-01
 
 See full write-up in `sources/daily/2027-01-01-self-evolution.md`.
